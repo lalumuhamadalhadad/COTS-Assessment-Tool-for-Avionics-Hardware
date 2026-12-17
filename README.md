@@ -77,7 +77,7 @@ Alternatively put it in `.streamlit/secrets.toml` (git-ignored). See `.env.examp
 ### Run the app
 
 ```bash
-python -m streamlit run app/streamlit_app.py
+.\.venv\Scripts\python.exe -m streamlit run app/streamlit_app.py
 ```
 
 Open http://localhost:8501 (the server listens on localhost only, see `.streamlit/config.toml`).
