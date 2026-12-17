@@ -1,0 +1,134 @@
+{
+  "config_id": "REF",
+  "description": "Reference configuration (REF-2, ALT1; M6 stage 1 proposal, not locked): SpeedyBee F405 Wing (4S battery to its PDB), Holybro M10 on SERIAL3 fed by a Pololu D24V10F5, RFD900 on SERIAL4 and FrSky X8R (SBUS via RCIN) on the SpeedyBee 5 V rail; plan connectors from the SpeedyBee document; mission -10..45 C; m_alloc 1000 g; D10 required functions.",
+  "components": [
+    {
+      "instance": "FC",
+      "component": "fc_speedybee_f405wing@v3"
+    },
+    {
+      "instance": "GPS1",
+      "component": "gnss_holybro_m10@v1"
+    },
+    {
+      "instance": "TEL1",
+      "component": "tel_rfd900@v1"
+    },
+    {
+      "instance": "RX1",
+      "component": "rx_frsky_x8r@v2"
+    },
+    {
+      "instance": "BEC1",
+      "component": "bec_pololu_d24v10f5@v2"
+    }
+  ],
+  "data_links": [
+    {
+      "id": "L1",
+      "from": {
+        "instance": "FC",
+        "port": "SERIAL3",
+        "connector": "JST-SH"
+      },
+      "to": {
+        "instance": "GPS1",
+        "port": "UART",
+        "connector": "JST-GH"
+      },
+      "interface": "UART",
+      "service": "GPS_UART",
+      "baud": 115200,
+      "harness": {
+        "ends": [
+          "JST-SH",
+          "JST-GH"
+        ],
+        "description": "SpeedyBee 6-pin SH1.0 GPS cable re-pinned to the M10 GH connector",
+        "source": {
+          "component": "fc_speedybee_f405wing",
+          "page": 3
+        }
+      }
+    },
+    {
+      "id": "L2",
+      "from": {
+        "instance": "FC",
+        "port": "SERIAL4",
+        "connector": "JST-GH"
+      },
+      "to": {
+        "instance": "TEL1",
+        "port": "UART",
+        "connector": "Pin headers"
+      },
+      "interface": "UART",
+      "service": "MAVLINK2",
+      "baud": 57600,
+      "harness": {
+        "ends": [
+          "JST-GH",
+          "PIN-HEADER"
+        ],
+        "description": "JST-GH to RFD900 pin-header lead",
+        "assumption": true
+      }
+    },
+    {
+      "id": "L3",
+      "from": {
+        "instance": "FC",
+        "port": "RCIN",
+        "connector": "PIN-HEADER"
+      },
+      "to": {
+        "instance": "RX1",
+        "port": "SBUS",
+        "connector": "PIN-HEADER"
+      },
+      "interface": "RCIN",
+      "service": "RCIN_SBUS"
+    }
+  ],
+  "power_links": [
+    {
+      "source": "BATTERY",
+      "loads": [
+        "FC",
+        "BEC1"
+      ]
+    },
+    {
+      "source": "BEC1",
+      "rail": "OUT",
+      "loads": [
+        "GPS1"
+      ]
+    },
+    {
+      "source": "FC",
+      "rail": "BEC_5V",
+      "loads": [
+        "TEL1",
+        "RX1"
+      ]
+    }
+  ],
+  "settings": {
+    "firmware_release": "Plane-4.7.2",
+    "battery_cells": 4,
+    "required_functions": [
+      "flight_control",
+      "navigation",
+      "telemetry",
+      "rc_input",
+      "power"
+    ],
+    "avionics_mass_allocation_g": 1000,
+    "mission_temperature_c": [
+      -10,
+      45
+    ]
+  }
+}

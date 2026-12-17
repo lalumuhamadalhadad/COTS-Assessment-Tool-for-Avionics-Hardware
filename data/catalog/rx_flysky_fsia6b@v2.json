@@ -1,0 +1,459 @@
+{
+  "component_id": "rx_flysky_fsia6b",
+  "version": 2,
+  "component_type": "rc_receiver",
+  "manufacturer": "FlySky",
+  "product": "Receiver",
+  "document": {
+    "file": "rx_flysky_fsia6b.pdf",
+    "sha256": "15c0bf5fe7b90db6fd5e26cf8396091e72624b9ffa7714c56ee9835008ce27a3",
+    "source_url": "https://originhobbies.com/wp-content/uploads/2025/11/FS-iA6B-User-manual-20240327.pdf",
+    "downloaded_on": "2026-11-18",
+    "source_type": "native_pdf"
+  },
+  "extraction": {
+    "run_id": "2026-11-26T12-58-17Z_rx_flysky_fsia6b",
+    "model_id": "gemini-3.8-flash",
+    "model_version": "gemini-3.8-flash",
+    "prompt_version": "v1.2",
+    "attempts": 1,
+    "schema_valid": true,
+    "manual_fill": false,
+    "latency_s": 49.813,
+    "tokens_in": 3542,
+    "tokens_out": 920,
+    "cost_usd": 0.023473
+  },
+  "fields": {
+    "supply_voltage": {
+      "model": {
+        "value": "4.0..8.4",
+        "unit": "V/DC",
+        "page": 1,
+        "evidence": "Input Power: 4.0-8.4V/DC"
+      },
+      "final": {
+        "value": "4.0..8.4",
+        "unit": "V",
+        "pages": [
+          1
+        ],
+        "evidence": "Input Power: 4.0-8.4V/DC"
+      },
+      "review_status": "corrected",
+      "review_note": "",
+      "na_source": null
+    },
+    "max_continuous_current": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "burst_current": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "logic_level": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "uart_count": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "i2c_count": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "can_count": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "rc_input_protocols": {
+      "model": {
+        "value": "PWM; PPM; i-BUS; S.BUS",
+        "unit": null,
+        "page": 1,
+        "evidence": "Data Output: PWM/PPM/i-BUS/S.BUS"
+      },
+      "final": {
+        "value": "PWM; PPM; i-BUS; S.BUS",
+        "unit": null,
+        "pages": [
+          1
+        ],
+        "evidence": "Data Output: PWM/PPM/i-BUS/S.BUS"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "telemetry_protocols": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "esc_protocols": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "default_baud_rate": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "bec_output_voltage": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "bec_output_current": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "operating_temperature": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "mass": {
+      "model": {
+        "value": "14.9",
+        "unit": "g",
+        "page": 1,
+        "evidence": "Weight: 14.9 g"
+      },
+      "final": {
+        "value": "14.9",
+        "unit": "g",
+        "pages": [
+          1
+        ],
+        "evidence": "Weight: 14.9 g"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "dimensions": {
+      "model": {
+        "value": "47 x 26.2 x 15",
+        "unit": "mm",
+        "page": 1,
+        "evidence": "Dimensions: 47 * 26.2 * 15 mm"
+      },
+      "final": {
+        "value": "47 x 26.2 x 15",
+        "unit": "mm",
+        "pages": [
+          1
+        ],
+        "evidence": "Dimensions: 47 * 26.2 * 15 mm"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "connector_types": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "firmware_support": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "main_processor": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "rf_frequency_range": {
+      "model": {
+        "value": "2.408..2.475",
+        "unit": "GHz",
+        "page": 1,
+        "evidence": "Frequency Range: 2.408-2.475GHz"
+      },
+      "final": {
+        "value": "2.408..2.475",
+        "unit": "GHz",
+        "pages": [
+          1
+        ],
+        "evidence": "Frequency Range: 2.408-2.475GHz"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    }
+  },
+  "review_fields": {
+    "load_current_a": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "hardware_revision": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "firmware_version": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "link_authentication": {
+      "model": null,
+      "final": {
+        "value": "two-way binding",
+        "unit": null,
+        "pages": [
+          2
+        ],
+        "evidence": "The receiver supports two-way binding."
+      },
+      "review_status": "filled",
+      "review_note": "",
+      "na_source": null
+    },
+    "logic_5v_tolerant": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    }
+  },
+  "functions": [],
+  "review": {
+    "reviewer": "Lalu Muhamad Alhadad",
+    "started_at": "2026-12-01T05:15:40Z",
+    "approved_at": "2026-12-01T05:16:26Z",
+    "active_review_s": 45.5,
+    "idle_excluded_s": 0.0,
+    "approved": true
+  },
+  "revision": {
+    "supersedes": "rx_flysky_fsia6b@v1",
+    "supersedes_sha256": "15d431fcef2b07da3329a5898698d2befa483fd410ccbc9a1daffc1b30df6d6c",
+    "reason": "M2-13: review fields must be filled, not confirmed",
+    "created_at": "2026-12-01T05:07:12Z"
+  },
+  "record_sha256": "fcc9d6a2c31e4d72e08074f589fd64bc8d37face9bb723d9d310d5897dc18688"
+}

@@ -1,0 +1,464 @@
+{
+  "component_id": "gnss_holybro_m10",
+  "version": 1,
+  "component_type": "gnss",
+  "manufacturer": "Holybro",
+  "product": "GNSS",
+  "document": {
+    "file": "gnss_holybro_m10.pdf",
+    "sha256": "20fabf388635e90e6832e418ce0bed2d41940691912627728f3579f9a921cbff",
+    "source_url": "https://docs.holybro.com/gps-and-rtk-system/m8n-m9n-m10-gps/standard-m10-m9n-m8n-gps/overview",
+    "downloaded_on": "2026-11-26",
+    "source_type": "web_print"
+  },
+  "extraction": {
+    "run_id": "2026-11-26T11-28-03Z_gnss_holybro_m10",
+    "model_id": "gemini-3.8-flash",
+    "model_version": "gemini-3.8-flash",
+    "prompt_version": "v1.2",
+    "attempts": 1,
+    "schema_valid": true,
+    "manual_fill": false,
+    "latency_s": 29.301,
+    "tokens_in": 4606,
+    "tokens_out": 1019,
+    "cost_usd": 0.01496
+  },
+  "fields": {
+    "supply_voltage": {
+      "model": {
+        "value": "4.7..5.2",
+        "unit": "V",
+        "page": 4,
+        "evidence": "Input Voltage 4.7-5.2V"
+      },
+      "final": {
+        "value": "4.7..5.2",
+        "unit": "V",
+        "pages": [
+          4
+        ],
+        "evidence": "Input Voltage 4.7-5.2V"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "max_continuous_current": {
+      "model": {
+        "value": "200",
+        "unit": "mA",
+        "page": 4,
+        "evidence": "Power consumption Less than 200mA @ 5V"
+      },
+      "final": {
+        "value": "200",
+        "unit": "mA",
+        "pages": [
+          4
+        ],
+        "evidence": "Power consumption Less than 200mA @ 5V"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "burst_current": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "logic_level": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "uart_count": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "i2c_count": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "can_count": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "rc_input_protocols": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "telemetry_protocols": {
+      "model": {
+        "value": "UBX; NMEA",
+        "unit": null,
+        "page": 4,
+        "evidence": "Output Protocol - UBX (U-blox) - NMEA"
+      },
+      "final": {
+        "value": "UBX; NMEA",
+        "unit": null,
+        "pages": [
+          4
+        ],
+        "evidence": "Output Protocol - UBX (U-blox) - NMEA"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "esc_protocols": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "default_baud_rate": {
+      "model": {
+        "value": "115200",
+        "unit": null,
+        "page": 4,
+        "evidence": "Default Baud Rate 115200"
+      },
+      "final": {
+        "value": "115200",
+        "unit": null,
+        "pages": [
+          4
+        ],
+        "evidence": "Default Baud Rate 115200"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "bec_output_voltage": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "bec_output_current": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "operating_temperature": {
+      "model": {
+        "value": "-40..80",
+        "unit": "C",
+        "page": 4,
+        "evidence": "Operating Temperature -40~80C"
+      },
+      "final": {
+        "value": "-40..80",
+        "unit": "C",
+        "pages": [
+          4
+        ],
+        "evidence": "Operating Temperature -40~80C"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "mass": {
+      "model": {
+        "value": "32",
+        "unit": "g",
+        "page": 4,
+        "evidence": "Weight (V1) 32g"
+      },
+      "final": {
+        "value": "32",
+        "unit": "g",
+        "pages": [
+          4
+        ],
+        "evidence": "Weight (V1) 32g"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "dimensions": {
+      "model": {
+        "value": "50 x 14.4",
+        "unit": "mm",
+        "page": 4,
+        "evidence": "Dimension (V1) φ50 x14.4 mm"
+      },
+      "final": {
+        "value": "50 x 14.4",
+        "unit": "mm",
+        "pages": [
+          4
+        ],
+        "evidence": "Dimension (V1) φ50 x14.4 mm"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "connector_types": {
+      "model": {
+        "value": "JST-GH-10P",
+        "unit": null,
+        "page": 4,
+        "evidence": "Port Type JST-GH-10P"
+      },
+      "final": {
+        "value": "JST-GH-10P",
+        "unit": null,
+        "pages": [
+          4
+        ],
+        "evidence": "Port Type JST-GH-10P"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "firmware_support": {
+      "model": {
+        "value": "PX4; ArduPilot; INAV; Betaflight",
+        "unit": null,
+        "page": 1,
+        "evidence": "Firmware Support for M10 GPS: PX4 1.14, ArduPilot 4.3, INAV 5.0.0, Betaflight 4.3.0 or newer is required."
+      },
+      "final": {
+        "value": "PX4; ArduPilot; INAV; Betaflight",
+        "unit": null,
+        "pages": [
+          1
+        ],
+        "evidence": "Firmware Support for M10 GPS: PX4 1.14, ArduPilot 4.3, INAV 5.0.0, Betaflight 4.3.0 or newer is required."
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "main_processor": {
+      "model": {
+        "value": "Ublox M10",
+        "unit": null,
+        "page": 4,
+        "evidence": "GNSS Receiver Ublox M10"
+      },
+      "final": {
+        "value": "Ublox M10",
+        "unit": null,
+        "pages": [
+          4
+        ],
+        "evidence": "GNSS Receiver Ublox M10"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "rf_frequency_range": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    }
+  },
+  "review_fields": {
+    "load_current_a": {
+      "model": null,
+      "final": {
+        "value": "200",
+        "unit": "mA",
+        "pages": [
+          4
+        ],
+        "evidence": "Less than 200 mA"
+      },
+      "review_status": "filled",
+      "review_note": "",
+      "na_source": null
+    },
+    "hardware_revision": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "firmware_version": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "link_authentication": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "logic_5v_tolerant": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    }
+  },
+  "functions": [],
+  "review": {
+    "reviewer": "Lalu Muhamad Alhadad",
+    "started_at": "2026-11-26T11:28:33Z",
+    "approved_at": "2026-11-26T12:48:44Z",
+    "active_review_s": 523.5,
+    "idle_excluded_s": 0.0,
+    "approved": true
+  },
+  "revision": null,
+  "record_sha256": "b3ab8398e9fb8e9f75d86d0d91be63892ca6e8f8cd34effe4e257eb3dcd5a21a"
+}

@@ -1,0 +1,22 @@
+{
+  "file": "ardupilot_Plane-4.7.2.json",
+  "sha256": "bcd9278fa441c811dd84682674f6205f30355bf9979c515343484e468c3d433b",
+  "table_version": 2,
+  "release_tag": "Plane-4.7.2",
+  "release_commit": "fb773567896014da007bca58358704d4a0d8516f",
+  "locked_at": "2026-11-20T21:33:56+04:00",
+  "locked_by": "Lalu Muhamad Alhadad",
+  "compiled_by": "Lalu Muhamad Alhadad",
+  "counts": {
+    "services": 15,
+    "boards": 4,
+    "peripheral_drivers": 14
+  },
+  "build_script_sha256": "413341c44e4ac41ceb8c2850a5e3fc97c2f1a4dddf6a607306d3b3d7b7311768",
+  "sources_index_sha256": "0ea095404375be507da1a452395a7a0c35117d287363d3cd8decf53b31896f4d",
+  "supersedes": {
+    "table_version": 1,
+    "sha256": "848b4088c40a1164320d6682b8c4a9a1c6864c49d1b78291b43c5388f97c8545",
+    "locked_at": "2026-11-18T22:06:14+04:00"
+  }
+}

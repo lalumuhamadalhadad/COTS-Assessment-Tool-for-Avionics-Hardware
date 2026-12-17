@@ -1,0 +1,472 @@
+{
+  "component_id": "tel_rfd900",
+  "version": 1,
+  "component_type": "telemetry_radio",
+  "manufacturer": "RFDesign",
+  "product": "Telemetry Module",
+  "document": {
+    "file": "tel_rfd900.pdf",
+    "sha256": "deebf90331fc2ae7d6ecd7c49b7bd94f2003e9a56199ec13a1eb28a33a279f31",
+    "source_url": "https://files.rfdesign.com.au/Files/documents/RFD900%20DataSheet.pdf",
+    "downloaded_on": "2026-11-18",
+    "source_type": "native_pdf"
+  },
+  "extraction": {
+    "run_id": "2026-11-26T18-10-50Z_tel_rfd900",
+    "model_id": "gemini-3.8-flash",
+    "model_version": "gemini-3.8-flash",
+    "prompt_version": "v1.2",
+    "attempts": 1,
+    "schema_valid": true,
+    "manual_fill": false,
+    "latency_s": 24.638,
+    "tokens_in": 13650,
+    "tokens_out": 1014,
+    "cost_usd": 0.02148
+  },
+  "fields": {
+    "supply_voltage": {
+      "model": {
+        "value": "4..5.5",
+        "unit": "V",
+        "page": 5,
+        "evidence": "Supply Voltage +5V nominal (+4V min, +5.5V max),"
+      },
+      "final": {
+        "value": "4..5.5",
+        "unit": "V",
+        "pages": [
+          5
+        ],
+        "evidence": "Supply Voltage +5V nominal (+4V min, +5.5V max),"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "max_continuous_current": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": "1",
+        "unit": "A",
+        "pages": [
+          5
+        ],
+        "evidence": "Transmit Current ~1 A peak at max power"
+      },
+      "review_status": "filled",
+      "review_note": "approximate (~); receive current ~60mA (p.5)",
+      "na_source": null
+    },
+    "burst_current": {
+      "model": {
+        "value": "1",
+        "unit": "A",
+        "page": 5,
+        "evidence": "Transmit Current ~1 A peak at max power"
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "reviewer"
+    },
+    "logic_level": {
+      "model": {
+        "value": "3.3",
+        "unit": "V",
+        "page": 5,
+        "evidence": "Serial Data Interface +3.3V nominal, 5V tolerant"
+      },
+      "final": {
+        "value": "3.3",
+        "unit": "V",
+        "pages": [
+          5
+        ],
+        "evidence": "Serial Data Interface +3.3V nominal, 5V tolerant"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "uart_count": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": "1",
+        "unit": null,
+        "pages": [
+          9
+        ],
+        "evidence": "RX Input UART Data In"
+      },
+      "review_status": "filled",
+      "review_note": "single UART (RX pin 7, TX pin 9) on 16-pin header",
+      "na_source": null
+    },
+    "i2c_count": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "can_count": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "rc_input_protocols": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "telemetry_protocols": {
+      "model": {
+        "value": "MAVLink",
+        "unit": null,
+        "page": 10,
+        "evidence": "Error correction routines, Mavlink protocol framing (user selectable)"
+      },
+      "final": {
+        "value": "MAVLink",
+        "unit": null,
+        "pages": [
+          10
+        ],
+        "evidence": "Error correction routines, Mavlink protocol framing (user selectable)"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "esc_protocols": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "default_baud_rate": {
+      "model": {
+        "value": "57600",
+        "unit": "baud",
+        "page": 10,
+        "evidence": "Its default serial port settings are as follows: • 57600 baud rate"
+      },
+      "final": {
+        "value": "57600",
+        "unit": "baud",
+        "pages": [
+          10
+        ],
+        "evidence": "Its default serial port settings are as follows: • 57600 baud rate"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "bec_output_voltage": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "bec_output_current": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "operating_temperature": {
+      "model": {
+        "value": "-40..85",
+        "unit": "degrees Celsius",
+        "page": 4,
+        "evidence": "Operating temperature of -40 to +85 degrees Celsius"
+      },
+      "final": {
+        "value": "-40..85",
+        "unit": "C",
+        "pages": [
+          4
+        ],
+        "evidence": "Operating temperature of -40 to +85 degrees Celsius"
+      },
+      "review_status": "corrected",
+      "review_note": "unit format only: model \"degrees Celsius\" → °C; value unchanged",
+      "na_source": null
+    },
+    "mass": {
+      "model": {
+        "value": "14.5",
+        "unit": "g",
+        "page": 4,
+        "evidence": "Weight of 14.5g"
+      },
+      "final": {
+        "value": "14.5",
+        "unit": "g",
+        "pages": [
+          4
+        ],
+        "evidence": "Weight of 14.5g"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "dimensions": {
+      "model": {
+        "value": "30 x 57 x 12.8",
+        "unit": "mm",
+        "page": 4,
+        "evidence": "Dimensions of 30mm x 57mm x 12.8mm"
+      },
+      "final": {
+        "value": "30 x 57 x 12.8",
+        "unit": "mm",
+        "pages": [
+          4
+        ],
+        "evidence": "Dimensions of 30mm x 57mm x 12.8mm"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "connector_types": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": "Pin headers",
+        "unit": null,
+        "pages": [
+          9
+        ],
+        "evidence": "Pin 1 of the FTDI cable (black wire) should connect to pin 1 of the RFD900 header"
+      },
+      "review_status": "filled",
+      "review_note": "antenna port connector type not stated; RPSMA mentioned only for an extension cable (p.12)",
+      "na_source": null
+    },
+    "firmware_support": {
+      "model": {
+        "value": "SiK",
+        "unit": null,
+        "page": 10,
+        "evidence": "It is called “SiK” and was created by Mike Smith and improved on by Andrew Tridgell and RFDesign."
+      },
+      "final": {
+        "value": "SiK",
+        "unit": null,
+        "pages": [
+          10
+        ],
+        "evidence": "It is called “SiK” and was created by Mike Smith and improved on by Andrew Tridgell and RFDesign."
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "main_processor": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "rf_frequency_range": {
+      "model": {
+        "value": "902..928",
+        "unit": "MHz",
+        "page": 4,
+        "evidence": "Operating frequency range of 902 – 928MHz"
+      },
+      "final": {
+        "value": "902..928",
+        "unit": "MHz",
+        "pages": [
+          4
+        ],
+        "evidence": "Operating frequency range of 902 – 928MHz"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    }
+  },
+  "review_fields": {
+    "load_current_a": {
+      "model": null,
+      "final": {
+        "value": "1",
+        "unit": "A",
+        "pages": [
+          5
+        ],
+        "evidence": "ransmit Current ~1 A peak at max power"
+      },
+      "review_status": "filled",
+      "review_note": "",
+      "na_source": null
+    },
+    "hardware_revision": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "firmware_version": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "link_authentication": {
+      "model": null,
+      "final": {
+        "value": "Network ID (NETID)",
+        "unit": null,
+        "pages": [
+          15
+        ],
+        "evidence": "NETID Network ID. It should be the same on both modems"
+      },
+      "review_status": "filled",
+      "review_note": "",
+      "na_source": null
+    },
+    "logic_5v_tolerant": {
+      "model": null,
+      "final": {
+        "value": true,
+        "unit": null,
+        "pages": [
+          5
+        ],
+        "evidence": "Serial Data Interface +3.3V nominal, 5V tolerant"
+      },
+      "review_status": "filled",
+      "review_note": "",
+      "na_source": null
+    }
+  },
+  "functions": [],
+  "review": {
+    "reviewer": "Lalu Muhamad Alhadad",
+    "started_at": "2026-11-26T18:11:15Z",
+    "approved_at": "2026-11-26T18:26:00Z",
+    "active_review_s": 769.7,
+    "idle_excluded_s": 0.0,
+    "approved": true
+  },
+  "revision": null,
+  "record_sha256": "7e6bf80e6dd7416794edc54e9f575af328e70aa9aecac5b2112c69d4433ace32"
+}

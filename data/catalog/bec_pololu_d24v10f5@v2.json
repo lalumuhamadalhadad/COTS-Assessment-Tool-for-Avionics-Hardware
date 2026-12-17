@@ -1,0 +1,459 @@
+{
+  "component_id": "bec_pololu_d24v10f5",
+  "version": 2,
+  "component_type": "bec",
+  "manufacturer": "Pololu",
+  "product": "BEC Pololu",
+  "document": {
+    "file": "bec_pololu_d24v10f5.pdf",
+    "sha256": "c321f12f339a46079b6033a7620ef119558073b0775c7567fe8b990a176ce067",
+    "source_url": "https://www.pololu.com/product/2831/specs?print=1",
+    "downloaded_on": "2026-11-18",
+    "source_type": "web_print"
+  },
+  "extraction": {
+    "run_id": "2026-11-23T12-46-52Z_bec_pololu_d24v10f5",
+    "model_id": "gemini-3.8-flash",
+    "model_version": "gemini-3.8-flash",
+    "prompt_version": "v1.2",
+    "attempts": 1,
+    "schema_valid": true,
+    "manual_fill": false,
+    "latency_s": 49.731,
+    "tokens_in": 3010,
+    "tokens_out": 903,
+    "cost_usd": 0.022222
+  },
+  "fields": {
+    "supply_voltage": {
+      "model": {
+        "value": "5.1..36",
+        "unit": "V",
+        "page": 1,
+        "evidence": "Input voltage range 5.1 V – 36 V"
+      },
+      "final": {
+        "value": "5.1..36",
+        "unit": "V",
+        "pages": [
+          1
+        ],
+        "evidence": "Input voltage range 5.1 V – 36 V"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "max_continuous_current": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": "1",
+        "unit": "A",
+        "pages": [
+          1
+        ],
+        "evidence": "Typical max output current"
+      },
+      "review_status": "filled",
+      "review_note": "",
+      "na_source": null
+    },
+    "burst_current": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "logic_level": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "uart_count": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "i2c_count": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "can_count": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "rc_input_protocols": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "telemetry_protocols": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "esc_protocols": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "default_baud_rate": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "bec_output_voltage": {
+      "model": {
+        "value": "5..5",
+        "unit": "V",
+        "page": 1,
+        "evidence": "Output voltage: 5 V"
+      },
+      "final": {
+        "value": "5..5",
+        "unit": "V",
+        "pages": [
+          1
+        ],
+        "evidence": "Output voltage: 5 V"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "bec_output_current": {
+      "model": {
+        "value": "1",
+        "unit": "A",
+        "page": 1,
+        "evidence": "Maximum output current: 1 A"
+      },
+      "final": {
+        "value": "1",
+        "unit": "A",
+        "pages": [
+          1
+        ],
+        "evidence": "Maximum output current: 1 A"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "operating_temperature": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "mass": {
+      "model": {
+        "value": "1.0",
+        "unit": "g",
+        "page": 1,
+        "evidence": "Weight: 1.0 g1"
+      },
+      "final": {
+        "value": "1.0",
+        "unit": "g",
+        "pages": [
+          1
+        ],
+        "evidence": "Weight: 1.0 g1"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "dimensions": {
+      "model": {
+        "value": "0.5 x 0.7 x 0.14",
+        "unit": "″",
+        "page": 1,
+        "evidence": "Size: 0.5″ × 0.7″ × 0.14″1"
+      },
+      "final": {
+        "value": "0.5 x 0.7 x 0.14",
+        "unit": "\"",
+        "pages": [
+          1
+        ],
+        "evidence": "Size: 0.5″ × 0.7″ × 0.14″1"
+      },
+      "review_status": "corrected",
+      "review_note": "unit format only: model \"″\" → \"\\\"\"; value unchanged",
+      "na_source": null
+    },
+    "connector_types": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "firmware_support": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "main_processor": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "rf_frequency_range": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    }
+  },
+  "review_fields": {
+    "load_current_a": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "hardware_revision": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "firmware_version": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "link_authentication": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "logic_5v_tolerant": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    }
+  },
+  "functions": [],
+  "review": {
+    "reviewer": "Lalu Muhamad Alhadad",
+    "started_at": "2026-11-26T13:22:26Z",
+    "approved_at": "2026-11-26T13:23:34Z",
+    "active_review_s": 34.0,
+    "idle_excluded_s": 0.0,
+    "approved": true
+  },
+  "revision": {
+    "supersedes": "bec_pololu_d24v10f5@v1",
+    "supersedes_sha256": "35eeda390593dd65b7f45bb5a63347240def808d8ee3473bde8b2a4eb617b556",
+    "reason": "Need to change dimensions unit",
+    "created_at": "2026-11-26T13:22:26Z"
+  },
+  "record_sha256": "3fb2fbe784de2964561d4ffee813ec398ff8940cc7f5baf661a1172aec2e2d3c"
+}

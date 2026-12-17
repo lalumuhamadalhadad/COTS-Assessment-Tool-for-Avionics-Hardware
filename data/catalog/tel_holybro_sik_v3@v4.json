@@ -1,0 +1,471 @@
+{
+  "component_id": "tel_holybro_sik_v3",
+  "version": 4,
+  "component_type": "telemetry_radio",
+  "manufacturer": "Holybro",
+  "product": "Holybro Telemetry V3",
+  "document": {
+    "file": "tel_holybro_sik_v3.pdf",
+    "sha256": "53db7fc970b52bd8c3abf3bf08c68cfcf3bb7989347dc07f317a70cc933e7c4f",
+    "source_url": "https://docs.holybro.com/radio/sik-telemetry-radio-v3",
+    "downloaded_on": "2026-11-18",
+    "source_type": "web_print"
+  },
+  "extraction": {
+    "run_id": "2026-11-22T05-56-16Z_tel_holybro_sik_v3",
+    "model_id": "gemini-3.8-flash",
+    "model_version": "gemini-3.8-flash",
+    "prompt_version": "v1.2",
+    "attempts": 1,
+    "schema_valid": true,
+    "manual_fill": false,
+    "latency_s": 31.754,
+    "tokens_in": 4606,
+    "tokens_out": 1040,
+    "cost_usd": 0.01766
+  },
+  "fields": {
+    "supply_voltage": {
+      "model": {
+        "value": "5..5",
+        "unit": "V",
+        "page": 5,
+        "evidence": "Input Voltage (DC) 5V"
+      },
+      "final": {
+        "value": "5..5",
+        "unit": "V",
+        "pages": [
+          5
+        ],
+        "evidence": "Input Voltage (DC) 5V"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "max_continuous_current": {
+      "model": {
+        "value": "100",
+        "unit": "mA",
+        "page": 5,
+        "evidence": "Transmit current: 100 mA at 20 dBm"
+      },
+      "final": {
+        "value": "100",
+        "unit": "mA",
+        "pages": [
+          5
+        ],
+        "evidence": "Transmit current: 100 mA at 20 dBm"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "burst_current": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "reviewer"
+    },
+    "logic_level": {
+      "model": {
+        "value": "3.3",
+        "unit": "V",
+        "page": 5,
+        "evidence": "Serial interface: 3.3 V UART"
+      },
+      "final": {
+        "value": "3.3",
+        "unit": "V",
+        "pages": [
+          5
+        ],
+        "evidence": "Serial interface: 3.3 V UART"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "uart_count": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "i2c_count": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "reviewer"
+    },
+    "can_count": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "reviewer"
+    },
+    "rc_input_protocols": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "reviewer"
+    },
+    "telemetry_protocols": {
+      "model": {
+        "value": "MAVLink",
+        "unit": null,
+        "page": 4,
+        "evidence": "Standard or MAVLink protocol framing"
+      },
+      "final": {
+        "value": "MAVLink",
+        "unit": null,
+        "pages": [
+          4
+        ],
+        "evidence": "Standard or MAVLink protocol framing"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "esc_protocols": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "reviewer"
+    },
+    "default_baud_rate": {
+      "model": {
+        "value": "57.6",
+        "unit": "kbps",
+        "page": 4,
+        "evidence": "57.6(default), 115.2 kbps"
+      },
+      "final": {
+        "value": "57.6",
+        "unit": "kbps",
+        "pages": [
+          4
+        ],
+        "evidence": "57.6(default), 115.2 kbps"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "bec_output_voltage": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "reviewer"
+    },
+    "bec_output_current": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "reviewer"
+    },
+    "operating_temperature": {
+      "model": {
+        "value": "40..85",
+        "unit": "°C",
+        "page": 5,
+        "evidence": "Operating Temperature 40~85°C"
+      },
+      "final": {
+        "value": "40..85",
+        "unit": "°C",
+        "pages": [
+          5
+        ],
+        "evidence": "Operating Temperature 40~85°C"
+      },
+      "review_status": "confirmed",
+      "review_note": "as written (\"40~85°C\"); minus sign likely missing in document",
+      "na_source": null
+    },
+    "mass": {
+      "model": {
+        "value": "23.5",
+        "unit": "g",
+        "page": 5,
+        "evidence": "Weight 23.5g w/ antenna"
+      },
+      "final": {
+        "value": "23.5",
+        "unit": "g",
+        "pages": [
+          5
+        ],
+        "evidence": "Weight 23.5g w/ antenna"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "dimensions": {
+      "model": {
+        "value": "28 x 53 x 10.7",
+        "unit": "mm",
+        "page": 5,
+        "evidence": "28 x 53 x 10.7mm (without antenna)"
+      },
+      "final": {
+        "value": "28 x 53 x 10.7",
+        "unit": "mm",
+        "pages": [
+          5
+        ],
+        "evidence": "28 x 53 x 10.7mm (without antenna)"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "connector_types": {
+      "model": {
+        "value": "JST-GH; Micro-USB; RP-SMA female",
+        "unit": null,
+        "page": 5,
+        "evidence": "6-pin JST-GH connector, 3.3V-TTL Micro-USB RP-SMA female"
+      },
+      "final": {
+        "value": "JST-GH; Micro-USB; RP-SMA female",
+        "unit": null,
+        "pages": [
+          5
+        ],
+        "evidence": "6-pin JST-GH connector, 3.3V-TTL Micro-USB RP-SMA female"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "firmware_support": {
+      "model": {
+        "value": "ArduPilot; PX4; SiK",
+        "unit": null,
+        "page": 1,
+        "evidence": "integrated with the Mission Planner, Ardupilot, QGroundControl, and PX4"
+      },
+      "final": {
+        "value": "ArduPilot; PX4; SiK",
+        "unit": null,
+        "pages": [
+          1
+        ],
+        "evidence": "integrated with the Mission Planner, Ardupilot, QGroundControl, and PX4"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "main_processor": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "rf_frequency_range": {
+      "model": {
+        "value": "902..928",
+        "unit": "MHz",
+        "page": 4,
+        "evidence": "902MHz - 928MHz or 414MHz - 460MHz"
+      },
+      "final": {
+        "value": "902..928",
+        "unit": "MHz",
+        "pages": [
+          4
+        ],
+        "evidence": "902MHz - 928MHz or 414MHz - 460MHz"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    }
+  },
+  "review_fields": {
+    "load_current_a": {
+      "model": null,
+      "final": {
+        "value": "100",
+        "unit": "mA",
+        "pages": [
+          5
+        ],
+        "evidence": "Transmit current: 100 mA at 20 dBm."
+      },
+      "review_status": "filled",
+      "review_note": "",
+      "na_source": null
+    },
+    "hardware_revision": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "firmware_version": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "link_authentication": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "logic_5v_tolerant": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    }
+  },
+  "functions": [],
+  "review": {
+    "reviewer": "Lalu Muhamad Alhadad",
+    "started_at": "2026-11-30T13:51:31Z",
+    "approved_at": "2026-11-30T13:55:27Z",
+    "active_review_s": 155.2,
+    "idle_excluded_s": 0.0,
+    "approved": true
+  },
+  "revision": {
+    "supersedes": "tel_holybro_sik_v3@v3",
+    "supersedes_sha256": "adf7e7e6cd273f46485ebcde7a393f9c32575d136fecd3674e9e1c42b65274be",
+    "reason": "M2-13: review field load_current_a must be filled, not confirmed (value unchanged).",
+    "created_at": "2026-11-30T13:51:31Z"
+  },
+  "record_sha256": "2b315df46b8c423af46a632e703c54d09df5e778458e14cce879f8d3d13198cd"
+}

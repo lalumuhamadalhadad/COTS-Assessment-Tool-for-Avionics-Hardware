@@ -1,0 +1,464 @@
+{
+  "component_id": "fc_matek_f411wse",
+  "version": 1,
+  "component_type": "flight_controller",
+  "manufacturer": "Matek System",
+  "product": "Flight Controller",
+  "document": {
+    "file": "fc_matek_f411wse.pdf",
+    "sha256": "a242973178f3f7ca0047a7fad70b0004064481cc6a7ad1fd2eedcb245e40b4e1",
+    "source_url": "https://www.mateksys.com/?portfolio=f411-wse",
+    "downloaded_on": "2026-11-18",
+    "source_type": "web_print"
+  },
+  "extraction": {
+    "run_id": "2026-11-25T11-24-09Z_fc_matek_f411wse",
+    "model_id": "gemini-3.8-flash",
+    "model_version": "gemini-3.8-flash",
+    "prompt_version": "v1.2",
+    "attempts": 1,
+    "schema_valid": true,
+    "manual_fill": false,
+    "latency_s": 45.145,
+    "tokens_in": 6734,
+    "tokens_out": 1024,
+    "cost_usd": 0.026141
+  },
+  "fields": {
+    "supply_voltage": {
+      "model": {
+        "value": "6..30",
+        "unit": "V",
+        "page": 4,
+        "evidence": "Input voltage range: 6~30V (2~6S LiPo)"
+      },
+      "final": {
+        "value": "6..30",
+        "unit": "V",
+        "pages": [
+          4
+        ],
+        "evidence": "Input voltage range: 6~30V (2~6S LiPo)"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "max_continuous_current": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "burst_current": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "logic_level": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "uart_count": {
+      "model": {
+        "value": "2",
+        "unit": null,
+        "page": 3,
+        "evidence": "2x Uarts"
+      },
+      "final": {
+        "value": "2",
+        "unit": null,
+        "pages": [
+          3
+        ],
+        "evidence": "2x Uarts"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "i2c_count": {
+      "model": {
+        "value": "1",
+        "unit": null,
+        "page": 3,
+        "evidence": "1x I2C"
+      },
+      "final": {
+        "value": "1",
+        "unit": null,
+        "pages": [
+          3
+        ],
+        "evidence": "1x I2C"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "can_count": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "rc_input_protocols": {
+      "model": {
+        "value": "SBUS; FPort; PPM; CrossFire; Spektrum; IBUS",
+        "unit": null,
+        "page": 8,
+        "evidence": "PPM RX2 Pad ... CrossFire UART2 (Tx2 Rx2) ... Spektrum/IBUS UART2 (Rx2)"
+      },
+      "final": {
+        "value": "SBUS; FPort; PPM; CrossFire; Spektrum; IBUS",
+        "unit": null,
+        "pages": [
+          8
+        ],
+        "evidence": "PPM RX2 Pad ... CrossFire UART2 (Tx2 Rx2) ... Spektrum/IBUS UART2 (Rx2)"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "telemetry_protocols": {
+      "model": {
+        "value": "Frsky Smartport",
+        "unit": null,
+        "page": 7,
+        "evidence": "Frsky Smartport ST2 pad Softserial-TX2 is enabled on TX2 pad by default"
+      },
+      "final": {
+        "value": "Frsky Smartport",
+        "unit": null,
+        "pages": [
+          7
+        ],
+        "evidence": "Frsky Smartport ST2 pad Softserial-TX2 is enabled on TX2 pad by default"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "esc_protocols": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "default_baud_rate": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "bec_output_voltage": {
+      "model": {
+        "value": "5..5",
+        "unit": "V",
+        "page": 4,
+        "evidence": "BEC 5V output"
+      },
+      "final": {
+        "value": "5..5",
+        "unit": "V",
+        "pages": [
+          4
+        ],
+        "evidence": "BEC 5V output"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "bec_output_current": {
+      "model": {
+        "value": "2",
+        "unit": "Amps",
+        "page": 4,
+        "evidence": "Continuous current: 2 Amps, Max.3A(5seconds/minute)"
+      },
+      "final": {
+        "value": "2",
+        "unit": "Amps",
+        "pages": [
+          4
+        ],
+        "evidence": "Continuous current: 2 Amps, Max.3A(5seconds/minute)"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "operating_temperature": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "mass": {
+      "model": {
+        "value": "8.5",
+        "unit": "g",
+        "page": 4,
+        "evidence": "Weight: 8.5g"
+      },
+      "final": {
+        "value": "8.5",
+        "unit": "g",
+        "pages": [
+          4
+        ],
+        "evidence": "Weight: 8.5g"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "dimensions": {
+      "model": {
+        "value": "28 x 28 x 14",
+        "unit": "mm",
+        "page": 4,
+        "evidence": "Dimensions: 28 x 28 x 14 mm"
+      },
+      "final": {
+        "value": "28 x 28 x 14",
+        "unit": "mm",
+        "pages": [
+          4
+        ],
+        "evidence": "Dimensions: 28 x 28 x 14 mm"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "connector_types": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "firmware_support": {
+      "model": {
+        "value": "INAV",
+        "unit": null,
+        "page": 4,
+        "evidence": "FC Firmware INAV Target: MATEKF411SE"
+      },
+      "final": {
+        "value": "INAV",
+        "unit": null,
+        "pages": [
+          4
+        ],
+        "evidence": "FC Firmware INAV Target: MATEKF411SE"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "main_processor": {
+      "model": {
+        "value": "STM32F411CEU6",
+        "unit": null,
+        "page": 3,
+        "evidence": "MCU: 100MHz STM32F411CEU6"
+      },
+      "final": {
+        "value": "STM32F411CEU6",
+        "unit": null,
+        "pages": [
+          3
+        ],
+        "evidence": "MCU: 100MHz STM32F411CEU6"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "rf_frequency_range": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    }
+  },
+  "review_fields": {
+    "load_current_a": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "hardware_revision": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "firmware_version": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "link_authentication": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "logic_5v_tolerant": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    }
+  },
+  "functions": [],
+  "review": {
+    "reviewer": "Lalu Muhamad Alhadad",
+    "started_at": "2026-11-25T11:24:54Z",
+    "approved_at": "2026-11-25T11:45:01Z",
+    "active_review_s": 636.4,
+    "idle_excluded_s": 0.0,
+    "approved": true
+  },
+  "revision": null,
+  "record_sha256": "cc5c877e88b22c0a055a54b84fae3d3e959514d9e8aca38844f33a5f480ed5f0"
+}

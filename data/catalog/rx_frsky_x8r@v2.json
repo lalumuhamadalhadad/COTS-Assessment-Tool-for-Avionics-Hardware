@@ -1,0 +1,461 @@
+{
+  "component_id": "rx_frsky_x8r",
+  "version": 2,
+  "component_type": "rc_receiver",
+  "manufacturer": "Frsky",
+  "product": "Receiver Radio",
+  "document": {
+    "file": "rx_frsky_x8r.pdf",
+    "sha256": "fe853f3757c93cd852812c39b355bde710119fb752caa47a87bf7e7a736113a5",
+    "source_url": "https://www.lindinger.at/media/bb/c0/1c/1619033855/9721189_EN_Manual.pdf?ts=1619033855",
+    "downloaded_on": "2026-11-18",
+    "source_type": "native_pdf"
+  },
+  "extraction": {
+    "run_id": "2026-11-26T13-30-23Z_rx_frsky_x8r",
+    "model_id": "gemini-3.8-flash",
+    "model_version": "gemini-3.8-flash",
+    "prompt_version": "v1.2",
+    "attempts": 1,
+    "schema_valid": true,
+    "manual_fill": false,
+    "latency_s": 15.646,
+    "tokens_in": 2478,
+    "tokens_out": 955,
+    "cost_usd": 0.008837
+  },
+  "fields": {
+    "supply_voltage": {
+      "model": {
+        "value": "4.0..10",
+        "unit": "V",
+        "page": 1,
+        "evidence": "Operating Voltage Range: 4.0~10V"
+      },
+      "final": {
+        "value": "4.0..10",
+        "unit": "V",
+        "pages": [
+          1
+        ],
+        "evidence": "Operating Voltage Range: 4.0~10V"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "max_continuous_current": {
+      "model": {
+        "value": "100",
+        "unit": "mA",
+        "page": 1,
+        "evidence": "Operating Current: 100mA@5V"
+      },
+      "final": {
+        "value": "100",
+        "unit": "mA",
+        "pages": [
+          1
+        ],
+        "evidence": "Operating Current: 100mA@5V"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "burst_current": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "logic_level": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "uart_count": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "i2c_count": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "can_count": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "rc_input_protocols": {
+      "model": {
+        "value": "SBUS",
+        "unit": null,
+        "page": 1,
+        "evidence": "1~16ch from SBUS port"
+      },
+      "final": {
+        "value": "SBUS",
+        "unit": null,
+        "pages": [
+          1
+        ],
+        "evidence": "1~16ch from SBUS port"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "telemetry_protocols": {
+      "model": {
+        "value": "SmartPort",
+        "unit": null,
+        "page": 1,
+        "evidence": "Smart Port (S. Port) is a signal wire full duplex digital transmission interface"
+      },
+      "final": {
+        "value": "SmartPort",
+        "unit": null,
+        "pages": [
+          1
+        ],
+        "evidence": "Smart Port (S. Port) is a signal wire full duplex digital transmission interface"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "esc_protocols": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "default_baud_rate": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "bec_output_voltage": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "bec_output_current": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "operating_temperature": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "mass": {
+      "model": {
+        "value": "16.6",
+        "unit": "g",
+        "page": 1,
+        "evidence": "Weight: 16.6g"
+      },
+      "final": {
+        "value": "16.6",
+        "unit": "g",
+        "pages": [
+          1
+        ],
+        "evidence": "Weight: 16.6g"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "dimensions": {
+      "model": {
+        "value": "46.47 x 26.78 x 14.12",
+        "unit": "mm",
+        "page": 1,
+        "evidence": "Dimension: 46.47×26.78×14.12mm (L × W × H)"
+      },
+      "final": {
+        "value": "46.47 x 26.78 x 14.12",
+        "unit": "mm",
+        "pages": [
+          1
+        ],
+        "evidence": "Dimension: 46.47×26.78×14.12mm (L × W × H)"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "connector_types": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "firmware_support": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "main_processor": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "rf_frequency_range": {
+      "model": {
+        "value": "2.4..2.4",
+        "unit": "GHz",
+        "page": 1,
+        "evidence": "FrSky 2.4GHz ACCST X8R Manual"
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "only band name \"2.4GHz\" in title (p.1); no frequency range stated",
+      "na_source": null
+    }
+  },
+  "review_fields": {
+    "load_current_a": {
+      "model": null,
+      "final": {
+        "value": "100",
+        "unit": "mA",
+        "pages": [
+          1
+        ],
+        "evidence": "Operating Current: 100mA"
+      },
+      "review_status": "filled",
+      "review_note": "",
+      "na_source": null
+    },
+    "hardware_revision": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "firmware_version": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "link_authentication": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "logic_5v_tolerant": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    }
+  },
+  "functions": [],
+  "review": {
+    "reviewer": "Lalu Muhamad Alhadad",
+    "started_at": "2026-12-01T05:16:44Z",
+    "approved_at": "2026-12-01T05:17:04Z",
+    "active_review_s": 19.9,
+    "idle_excluded_s": 0.0,
+    "approved": true
+  },
+  "revision": {
+    "supersedes": "rx_frsky_x8r@v1",
+    "supersedes_sha256": "8a957ebdf031298a846809aba9943dcdb4404d2841364cf4b4d183ccadcc00ce",
+    "reason": "Band name in the manual title is not a frequency range",
+    "created_at": "2026-12-01T05:07:12Z"
+  },
+  "record_sha256": "d2de264833ac98e75c6360301fc6b67556e49b7d0c7a8226a3075a822913ada7"
+}

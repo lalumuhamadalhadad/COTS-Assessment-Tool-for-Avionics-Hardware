@@ -1,0 +1,469 @@
+{
+  "component_id": "rx_radiomaster_rp1",
+  "version": 3,
+  "component_type": "rc_receiver",
+  "manufacturer": "Radiomaster",
+  "product": "Receiver Radio",
+  "document": {
+    "file": "rx_radiomaster_rp1.pdf",
+    "sha256": "37329d09053d99d0638b5a9b4f5520df0a9d50133cb963c8aef61768b0dea328",
+    "source_url": "https://cdn.shopify.com/s/files/1/0609/8324/7079/files/RP1_User_Manual.pdf",
+    "downloaded_on": "2026-11-18",
+    "source_type": "native_pdf"
+  },
+  "extraction": {
+    "run_id": "2026-11-26T13-36-25Z_rx_radiomaster_rp1",
+    "model_id": "gemini-3.8-flash",
+    "model_version": "gemini-3.8-flash",
+    "prompt_version": "v1.2",
+    "attempts": 1,
+    "schema_valid": true,
+    "manual_fill": false,
+    "latency_s": 22.392,
+    "tokens_in": 3010,
+    "tokens_out": 935,
+    "cost_usd": 0.013635
+  },
+  "fields": {
+    "supply_voltage": {
+      "model": {
+        "value": "5..5",
+        "unit": "V",
+        "page": 1,
+        "evidence": "Input Voltage: 5V"
+      },
+      "final": {
+        "value": "5..5",
+        "unit": "V",
+        "pages": [
+          1
+        ],
+        "evidence": "Input Voltage: 5V"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "max_continuous_current": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "burst_current": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "logic_level": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "uart_count": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "i2c_count": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "can_count": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "rc_input_protocols": {
+      "model": {
+        "value": "CRSF",
+        "unit": null,
+        "page": 1,
+        "evidence": "Receiver protocol: CRSF"
+      },
+      "final": {
+        "value": "CRSF",
+        "unit": null,
+        "pages": [
+          1
+        ],
+        "evidence": "Receiver protocol: CRSF"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "telemetry_protocols": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "esc_protocols": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "default_baud_rate": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "bec_output_voltage": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "bec_output_current": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "operating_temperature": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "mass": {
+      "model": {
+        "value": "2.2",
+        "unit": "g",
+        "page": 1,
+        "evidence": "Weight: 2.2g (w/antenna)"
+      },
+      "final": {
+        "value": "2.2",
+        "unit": "g",
+        "pages": [
+          1
+        ],
+        "evidence": "Weight: 2.2g (w/antenna)"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "dimensions": {
+      "model": {
+        "value": "13 x 11 x 3",
+        "unit": "mm",
+        "page": 1,
+        "evidence": "Size: 13*11*3mm"
+      },
+      "final": {
+        "value": "13 x 11 x 3",
+        "unit": "mm",
+        "pages": [
+          1
+        ],
+        "evidence": "Size: 13*11*3mm"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "connector_types": {
+      "model": {
+        "value": "U.FL",
+        "unit": null,
+        "page": 1,
+        "evidence": "1x 65mm UFL 2.4Ghz T-Antenna"
+      },
+      "final": {
+        "value": "U.FL",
+        "unit": null,
+        "pages": [
+          1
+        ],
+        "evidence": "1x 65mm UFL 2.4Ghz T-Antenna"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "firmware_support": {
+      "model": {
+        "value": "Betaflight",
+        "unit": null,
+        "page": 1,
+        "evidence": "Open Betaflight Configurator, go to Ports tab and enable the corresponding UART as a Serial RX"
+      },
+      "final": {
+        "value": "Betaflight",
+        "unit": null,
+        "pages": [
+          1
+        ],
+        "evidence": "Open Betaflight Configurator, go to Ports tab and enable the corresponding UART as a Serial RX"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "main_processor": {
+      "model": {
+        "value": "ESP8285",
+        "unit": null,
+        "page": 1,
+        "evidence": "MCU: ESP8285"
+      },
+      "final": {
+        "value": "ESP8285",
+        "unit": null,
+        "pages": [
+          1
+        ],
+        "evidence": "MCU: ESP8285"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "rf_frequency_range": {
+      "model": {
+        "value": "2400..2483",
+        "unit": "MHz",
+        "page": 1,
+        "evidence": "Frequency Band: 2400MHz-2483MHz"
+      },
+      "final": {
+        "value": "2400..2483",
+        "unit": "MHz",
+        "pages": [
+          1
+        ],
+        "evidence": "Frequency Band: 2400MHz-2483MHz"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    }
+  },
+  "review_fields": {
+    "load_current_a": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "hardware_revision": {
+      "model": null,
+      "final": {
+        "value": "V1.2",
+        "unit": null,
+        "pages": [
+          1
+        ],
+        "evidence": "V1.2"
+      },
+      "review_status": "filled",
+      "review_note": "",
+      "na_source": null
+    },
+    "firmware_version": {
+      "model": null,
+      "final": {
+        "value": "ExpressLRS v3.0",
+        "unit": null,
+        "pages": [
+          1
+        ],
+        "evidence": "Firmware (pre-installed): ExpressLRS v3.0"
+      },
+      "review_status": "filled",
+      "review_note": "",
+      "na_source": null
+    },
+    "link_authentication": {
+      "model": null,
+      "final": {
+        "value": "Binding Phrase",
+        "unit": null,
+        "pages": [
+          1
+        ],
+        "evidence": "Binding Phrase field must be uncommented in Device options on the RX."
+      },
+      "review_status": "filled",
+      "review_note": "traditional binding also described (bind mode via power cycle x3, [BIND] in ExpressLRS Lua script, binding pulse)",
+      "na_source": null
+    },
+    "logic_5v_tolerant": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    }
+  },
+  "functions": [],
+  "review": {
+    "reviewer": "Lalu Muhamad Alhadad",
+    "started_at": "2026-11-26T18:06:42Z",
+    "approved_at": "2026-11-26T18:07:29Z",
+    "active_review_s": 30.8,
+    "idle_excluded_s": 0.0,
+    "approved": true
+  },
+  "revision": {
+    "supersedes": "rx_radiomaster_rp1@v2",
+    "supersedes_sha256": "31c6bf77308b19f91a6d4bd7aa305c07abc94c0046d6efb3792b80916a158671",
+    "reason": "Catalog check 2026-11-26: corrections per REVIEW_GUIDE (A1 output type / current-sensor rating is not FC consumption / review fields stated in document).",
+    "created_at": "2026-11-26T18:06:42Z"
+  },
+  "record_sha256": "f5be821ed20cf1aa53ac04b67af1b99ddbac354ddb86c2022eba5da365b9c07e"
+}

@@ -1,0 +1,465 @@
+{
+  "component_id": "pm_holybro_pm02_v3",
+  "version": 2,
+  "component_type": "power_module",
+  "manufacturer": "Holybro",
+  "product": "Power Module",
+  "document": {
+    "file": "pm_holybro_pm02_v3.pdf",
+    "sha256": "abd4d47b458e9ca95c89ea63109c916695bf8777932a6f16339810b7838c5d14",
+    "source_url": "https://holybro.com/products/pm02-v3-12s-power-module",
+    "downloaded_on": "2026-11-20",
+    "source_type": "web_print"
+  },
+  "extraction": {
+    "run_id": "2026-11-26T12-50-48Z_pm_holybro_pm02_v3",
+    "model_id": "gemini-3.8-flash",
+    "model_version": "gemini-3.8-flash",
+    "prompt_version": "v1.2",
+    "attempts": 1,
+    "schema_valid": true,
+    "manual_fill": false,
+    "latency_s": 19.462,
+    "tokens_in": 6202,
+    "tokens_out": 964,
+    "cost_usd": 0.01424
+  },
+  "fields": {
+    "supply_voltage": {
+      "model": {
+        "value": "2..12",
+        "unit": "S",
+        "page": 2,
+        "evidence": "Input Voltage: 2S-12S"
+      },
+      "final": {
+        "value": "2..12",
+        "unit": "S",
+        "pages": [
+          2
+        ],
+        "evidence": "Input Voltage: 2S-12S"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "max_continuous_current": {
+      "model": {
+        "value": "60",
+        "unit": "A",
+        "page": 2,
+        "evidence": "PCB Cont. Current Rating: 60A"
+      },
+      "final": {
+        "value": "60",
+        "unit": "A",
+        "pages": [
+          2
+        ],
+        "evidence": "PCB Cont. Current Rating: 60A"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "burst_current": {
+      "model": {
+        "value": "100",
+        "unit": "A",
+        "page": 2,
+        "evidence": "PCB Burst Current Rating: 100A (<60 Sec)"
+      },
+      "final": {
+        "value": "100",
+        "unit": "A",
+        "pages": [
+          2
+        ],
+        "evidence": "PCB Burst Current Rating: 100A (<60 Sec)"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "logic_level": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "uart_count": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "i2c_count": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "can_count": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "rc_input_protocols": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "telemetry_protocols": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": "Analog",
+        "unit": null,
+        "pages": [
+          2
+        ],
+        "evidence": "This PM02 Power Module uses analog data output"
+      },
+      "review_status": "filled",
+      "review_note": "",
+      "na_source": null
+    },
+    "esc_protocols": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "default_baud_rate": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "bec_output_voltage": {
+      "model": {
+        "value": "5.2..5.2",
+        "unit": "V",
+        "page": 2,
+        "evidence": "Output: DC 5.2V & 3A Max"
+      },
+      "final": {
+        "value": "5.2..5.2",
+        "unit": "V",
+        "pages": [
+          2
+        ],
+        "evidence": "Output: DC 5.2V & 3A Max"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "bec_output_current": {
+      "model": {
+        "value": "3",
+        "unit": "A",
+        "page": 2,
+        "evidence": "Output: DC 5.2V & 3A Max"
+      },
+      "final": {
+        "value": "3",
+        "unit": "A",
+        "pages": [
+          2
+        ],
+        "evidence": "Output: DC 5.2V & 3A Max"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "operating_temperature": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "mass": {
+      "model": {
+        "value": "20",
+        "unit": "g",
+        "page": 2,
+        "evidence": "Weight: 20g"
+      },
+      "final": {
+        "value": "20",
+        "unit": "g",
+        "pages": [
+          2
+        ],
+        "evidence": "Weight: 20g"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "dimensions": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "connector_types": {
+      "model": {
+        "value": "JST-GH; Molex; XT60",
+        "unit": null,
+        "page": 2,
+        "evidence": "6 Pin JST-GH cable. It comes with pre-soldered wires, capacitor, and XT60 connector on both ends"
+      },
+      "final": {
+        "value": "JST-GH; Molex; XT60",
+        "unit": null,
+        "pages": [
+          2
+        ],
+        "evidence": "6 Pin JST-GH cable. It comes with pre-soldered wires, capacitor, and XT60 connector on both ends"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "firmware_support": {
+      "model": {
+        "value": "PX4; ArduPilot",
+        "unit": null,
+        "page": 2,
+        "evidence": "Setup guide for PX4 & Ardupilot can be found in the Holybro Doc here."
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "OVERRIDE",
+      "na_source": "reviewer"
+    },
+    "main_processor": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "rf_frequency_range": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    }
+  },
+  "review_fields": {
+    "load_current_a": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "hardware_revision": {
+      "model": null,
+      "final": {
+        "value": "V3",
+        "unit": null,
+        "pages": [
+          1
+        ],
+        "evidence": "PM02 V3 Power Module"
+      },
+      "review_status": "filled",
+      "review_note": "",
+      "na_source": null
+    },
+    "firmware_version": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "link_authentication": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "logic_5v_tolerant": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    }
+  },
+  "functions": [],
+  "review": {
+    "reviewer": "Lalu Muhamad Alhadad",
+    "started_at": "2026-11-26T17:59:24Z",
+    "approved_at": "2026-11-26T18:00:33Z",
+    "active_review_s": 40.8,
+    "idle_excluded_s": 0.0,
+    "approved": true
+  },
+  "revision": {
+    "supersedes": "pm_holybro_pm02_v3@v1",
+    "supersedes_sha256": "9214472e0c81f7e70c023adcd166315d02633ca0a309506f8e8efb2e79435b1d",
+    "reason": "Catalog check 2026-11-26: corrections per REVIEW_GUIDE (A1 output type / current-sensor rating is not FC consumption / review fields stated in document).",
+    "created_at": "2026-11-26T17:59:23Z"
+  },
+  "record_sha256": "04efdbf9c47f6d285913bb97a34a0d87582eecac48718c66c591f08df22dda54"
+}

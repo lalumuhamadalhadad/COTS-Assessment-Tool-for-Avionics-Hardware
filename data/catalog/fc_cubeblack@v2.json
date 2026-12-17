@@ -1,0 +1,463 @@
+{
+  "component_id": "fc_cubeblack",
+  "version": 2,
+  "component_type": "flight_controller",
+  "manufacturer": "Pixhawk",
+  "product": "Pixhawk Cube Black",
+  "document": {
+    "file": "fc_cubeblack.pdf",
+    "sha256": "8c48e99a334a8bc49059f28851a6b595c87937105dba82aac8726fa6b8485a50",
+    "source_url": "https://docs.px4.io/main/en/flight_controller/pixhawk-2",
+    "downloaded_on": "2026-11-18",
+    "source_type": "web_print"
+  },
+  "extraction": {
+    "run_id": "2026-11-23T12-56-29Z_fc_cubeblack",
+    "model_id": "gemini-3.8-flash",
+    "model_version": "gemini-3.8-flash",
+    "prompt_version": "v1.2",
+    "attempts": 1,
+    "schema_valid": true,
+    "manual_fill": false,
+    "latency_s": 28.37,
+    "tokens_in": 6734,
+    "tokens_out": 986,
+    "cost_usd": 0.016822
+  },
+  "fields": {
+    "supply_voltage": {
+      "model": {
+        "value": "4.8..5.4",
+        "unit": "V",
+        "page": 5,
+        "evidence": "Power module input (4.8V to 5.4V)"
+      },
+      "final": {
+        "value": "4.8..5.4",
+        "unit": "V",
+        "pages": [
+          5
+        ],
+        "evidence": "Power module input (4.8V to 5.4V)"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "max_continuous_current": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "burst_current": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "logic_level": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "uart_count": {
+      "model": {
+        "value": "5",
+        "unit": null,
+        "page": 4,
+        "evidence": "5x UART (serial ports), one high-power capable, 2x with HW flow control"
+      },
+      "final": {
+        "value": "5",
+        "unit": null,
+        "pages": [
+          4
+        ],
+        "evidence": "5x UART (serial ports), one high-power capable, 2x with HW flow control"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "i2c_count": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "can_count": {
+      "model": {
+        "value": "2",
+        "unit": null,
+        "page": 4,
+        "evidence": "2x CAN (one with internal 3.3V transceiver, one on expansion connector)"
+      },
+      "final": {
+        "value": "2",
+        "unit": null,
+        "pages": [
+          4
+        ],
+        "evidence": "2x CAN (one with internal 3.3V transceiver, one on expansion connector)"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "rc_input_protocols": {
+      "model": {
+        "value": "Spektrum DSM; DSM2; DSM-X; Futaba S.BUS; PPM",
+        "unit": null,
+        "page": 4,
+        "evidence": "Spektrum DSM / DSM2 / DSM-X® Satellite compatible input Futaba S.BUS® compatible input and output PPM sum signal input"
+      },
+      "final": {
+        "value": "Spektrum DSM; DSM2; DSM-X; Futaba S.BUS; PPM",
+        "unit": null,
+        "pages": [
+          4
+        ],
+        "evidence": "Spektrum DSM / DSM2 / DSM-X® Satellite compatible input Futaba S.BUS® compatible input and output PPM sum signal input"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "telemetry_protocols": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "esc_protocols": {
+      "model": {
+        "value": "PWM",
+        "unit": null,
+        "page": 3,
+        "evidence": "14 PWM / Servo outputs (8 with failsafe and manual override, 6 auxiliary, high-power compatible)"
+      },
+      "final": {
+        "value": "PWM",
+        "unit": null,
+        "pages": [
+          3
+        ],
+        "evidence": "14 PWM / Servo outputs (8 with failsafe and manual override, 6 auxiliary, high-power compatible)"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "default_baud_rate": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "bec_output_voltage": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "bec_output_current": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "operating_temperature": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "mass": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "dimensions": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "connector_types": {
+      "model": {
+        "value": "microUSB",
+        "unit": null,
+        "page": 4,
+        "evidence": "Internal microUSB port and external microUSB port extension"
+      },
+      "final": {
+        "value": "microUSB",
+        "unit": null,
+        "pages": [
+          4
+        ],
+        "evidence": "Internal microUSB port and external microUSB port extension"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "firmware_support": {
+      "model": {
+        "value": "PX4",
+        "unit": null,
+        "page": 1,
+        "evidence": "runs PX4 on the NuttX OS"
+      },
+      "final": {
+        "value": "PX4",
+        "unit": null,
+        "pages": [
+          1
+        ],
+        "evidence": "runs PX4 on the NuttX OS"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "main_processor": {
+      "model": {
+        "value": "STM32F427",
+        "unit": null,
+        "page": 3,
+        "evidence": "32bit STM32F427 Cortex-M4F® core with FPU"
+      },
+      "final": {
+        "value": "STM32F427",
+        "unit": null,
+        "pages": [
+          3
+        ],
+        "evidence": "32bit STM32F427 Cortex-M4F® core with FPU"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "rf_frequency_range": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    }
+  },
+  "review_fields": {
+    "load_current_a": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "hardware_revision": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "\"Pixhawk-project FMUv3 open hardware design\" (p.1) is the reference-design standard, not a board revision",
+      "na_source": null
+    },
+    "firmware_version": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "link_authentication": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "logic_5v_tolerant": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    }
+  },
+  "functions": [],
+  "review": {
+    "reviewer": "Lalu Muhamad Alhadad",
+    "started_at": "2026-12-01T05:17:31Z",
+    "approved_at": "2026-12-01T05:18:02Z",
+    "active_review_s": 30.7,
+    "idle_excluded_s": 0.0,
+    "approved": true
+  },
+  "revision": {
+    "supersedes": "fc_cubeblack@v1",
+    "supersedes_sha256": "91e4399f1a258889e9cff9c4903a4a310884cfb1da16ee2098aa0e0ba32195a1",
+    "reason": "FMUv3 is a standard, not a board revision",
+    "created_at": "2026-12-01T05:07:12Z"
+  },
+  "record_sha256": "50d877e8d746d3dac0204742099c071ec0cca5633993947d6150e66f907e4ca7"
+}

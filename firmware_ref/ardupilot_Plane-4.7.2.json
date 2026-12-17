@@ -1,0 +1,2449 @@
+{
+  "firmware": "ArduPilot",
+  "release_tag": "Plane-4.7.2",
+  "release_commit": "fb773567896014da007bca58358704d4a0d8516f",
+  "release_date": "2026-10-14",
+  "commit_date": "2026-10-11",
+  "compiled_by": "Lalu Muhamad Alhadad",
+  "compiled_on": "2026-11-18",
+  "status": "locked",
+  "table_version": 2,
+  "notes": [
+    "Table version 2 (M1-FW6, 2026-11-20): RC service interfaces per protocol from the backend handlers at commit fb773567 and ArduPilot docs; battery analog inputs per board from hwdef. Version 1 (locked 2026-11-18) is in the Git history. Any change after locking = new table version + new lock, logged in docs/DECISIONS.md.",
+    "Prepared from source files at the tag commit (see firmware_ref/sources/INDEX.md); every row to be checked by the compiler before commit.",
+    "Support listed here is support in the release source. Many drivers are compile-time options (e.g. #if AP_RCPROTOCOL_*_ENABLED in AP_RCProtocol.h); inclusion in a given board's build is checked per board when boards are added.",
+    "exclusive_port = true: when connected over UART the service needs its own SERIALn port (one SERIALn_PROTOCOL per port, R10)."
+  ],
+  "boards": {
+    "fc_pixhawk6c": {
+      "target": "Pixhawk6C",
+      "target_in_release": true,
+      "can_ports": 2,
+      "i2c_ports": 2,
+      "serial_ports": [
+        {
+          "port": "SERIAL0",
+          "label": "USB",
+          "hw_uart": "OTG1",
+          "interface": "USB",
+          "usable": false,
+          "default_service": "MAVLINK2",
+          "note": ""
+        },
+        {
+          "port": "SERIAL1",
+          "label": "TELEM1",
+          "hw_uart": "UART7",
+          "interface": "UART",
+          "usable": true,
+          "default_service": "MAVLINK2",
+          "note": "RTS/CTS defined"
+        },
+        {
+          "port": "SERIAL2",
+          "label": "TELEM2",
+          "hw_uart": "UART5",
+          "interface": "UART",
+          "usable": true,
+          "default_service": "MAVLINK2",
+          "note": "RTS/CTS defined"
+        },
+        {
+          "port": "SERIAL3",
+          "label": "GPS1",
+          "hw_uart": "USART1",
+          "interface": "UART",
+          "usable": true,
+          "default_service": "GPS_UART",
+          "note": ""
+        },
+        {
+          "port": "SERIAL4",
+          "label": "GPS2",
+          "hw_uart": "UART8",
+          "interface": "UART",
+          "usable": true,
+          "default_service": "GPS_UART",
+          "note": ""
+        },
+        {
+          "port": "SERIAL5",
+          "label": "TELEM3",
+          "hw_uart": "USART2",
+          "interface": "UART",
+          "usable": true,
+          "default_service": null,
+          "note": "hwdef comment: 'uart2 telem3'"
+        },
+        {
+          "port": "SERIAL6",
+          "label": "DEBUG",
+          "hw_uart": "USART3",
+          "interface": "UART",
+          "usable": true,
+          "default_service": null,
+          "note": "hwdef comment: 'debug uart'; usable as a serial port. Physical port is the DEBUG connector, so its connector type may differ from TELEM; label to be filled from the Holybro Ports page during catalog review"
+        },
+        {
+          "port": "SERIAL7",
+          "label": "USB2",
+          "hw_uart": "OTG2",
+          "interface": "USB",
+          "usable": false,
+          "default_service": "MAVLINK2",
+          "note": "second USB interface; default HAL_OTG2_PROTOCOL = MAVLink2 (chibios_hwdef.py 1871-1874)"
+        }
+      ],
+      "notes": [
+        "STM32H743, FLASH_SIZE_KB 2048 -> HAL_PROGRAM_SIZE_LIMIT_KB 2048 (> 1024): size-gated drivers such as INA2XX are built.",
+        "USART6 is the IOMCU link (IOMCU_UART), not a SERIALn port; the RC input pin is on the IOMCU.",
+        "I2C_ORDER I2C4 I2C1 I2C2: I2C4 internal; external buses I2C1 (GPS1+MAG) and I2C2 (GPS2+MAG).",
+        "defaults.parm sets BATT_MONITOR 4 (analog power brick)."
+      ],
+      "battery_inputs": [
+        {
+          "port": "BATT1",
+          "voltage_sens": "PC5 BATT_VOLTAGE_SENS",
+          "current_sens": "PC4 BATT_CURRENT_SENS",
+          "volt_pin": 8,
+          "curr_pin": 4,
+          "note": "HAL_BATT_VOLT_PIN 8, HAL_BATT_CURR_PIN 4 (hwdef 89-90)"
+        },
+        {
+          "port": "BATT2",
+          "voltage_sens": "PB1 BATT2_VOLTAGE_SENS",
+          "current_sens": "PA2 BATT2_CURRENT_SENS",
+          "volt_pin": 5,
+          "curr_pin": 14,
+          "note": "defaults.parm BATT2_VOLT_PIN 5, BATT2_CURR_PIN 14"
+        }
+      ],
+      "sources": [
+        {
+          "file": "libraries/AP_HAL_ChibiOS/hwdef/Pixhawk6C/hwdef.dat",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "81-92",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_HAL_ChibiOS/hwdef/Pixhawk6C/hwdef.dat",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_HAL_ChibiOS/hwdef/Pixhawk6C/hwdef.dat",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "181-182",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_HAL_ChibiOS/hwdef/Pixhawk6C/hwdef.dat",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_HAL_ChibiOS/hwdef/Pixhawk6C/defaults.parm",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "4-5",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_HAL_ChibiOS/hwdef/Pixhawk6C/defaults.parm",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_HAL_ChibiOS/hwdef/Pixhawk6C/hwdef.dat",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "9,32",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_HAL_ChibiOS/hwdef/Pixhawk6C/hwdef.dat",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_HAL_ChibiOS/hwdef/Pixhawk6C/hwdef.dat",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "35-36",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_HAL_ChibiOS/hwdef/Pixhawk6C/hwdef.dat",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_HAL_ChibiOS/hwdef/Pixhawk6C/hwdef.dat",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "38-40",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_HAL_ChibiOS/hwdef/Pixhawk6C/hwdef.dat",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_HAL_ChibiOS/hwdef/Pixhawk6C/hwdef.dat",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "46-73",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_HAL_ChibiOS/hwdef/Pixhawk6C/hwdef.dat",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_HAL_ChibiOS/hwdef/Pixhawk6C/hwdef.dat",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "75-79",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_HAL_ChibiOS/hwdef/Pixhawk6C/hwdef.dat",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_HAL_ChibiOS/hwdef/Pixhawk6C/hwdef.dat",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "123-128",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_HAL_ChibiOS/hwdef/Pixhawk6C/hwdef.dat",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_HAL_ChibiOS/hwdef/Pixhawk6C/hwdef.dat",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "131-146",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_HAL_ChibiOS/hwdef/Pixhawk6C/hwdef.dat",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_HAL_ChibiOS/hwdef/Pixhawk6C/defaults.parm",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "1-2",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_HAL_ChibiOS/hwdef/Pixhawk6C/defaults.parm",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_HAL_ChibiOS/hwdef/scripts/chibios_hwdef.py",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "1871-1874",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_HAL_ChibiOS/hwdef/scripts/chibios_hwdef.py",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "37-38",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "47-48",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "60-61",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "73-74",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "86-87",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "99-100",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "112-113",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "125-126",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_HAL_ChibiOS/hwdef/scripts/chibios_hwdef.py",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "1022-1024,1034",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_HAL_ChibiOS/hwdef/scripts/chibios_hwdef.py",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_HAL/board/chibios.h",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "29-31",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_HAL/board/chibios.h",
+          "accessed": "2026-11-18"
+        }
+      ]
+    },
+    "fc_speedybee_f405wing": {
+      "target": "SpeedyBeeF405WING",
+      "target_in_release": true,
+      "can_ports": 0,
+      "i2c_ports": 1,
+      "serial_ports": [
+        {
+          "port": "SERIAL0",
+          "label": "USB",
+          "hw_uart": "OTG1",
+          "interface": "USB",
+          "usable": false,
+          "default_service": "MAVLINK2",
+          "note": ""
+        },
+        {
+          "port": "SERIAL1",
+          "label": "ELRS",
+          "hw_uart": "USART1",
+          "interface": "UART",
+          "usable": true,
+          "default_service": null,
+          "note": "defaults.parm: SERIAL1_PROTOCOL 23 (RCIN)"
+        },
+        {
+          "port": "SERIAL2",
+          "label": "RCIN",
+          "hw_uart": "USART2",
+          "interface": "UART",
+          "usable": false,
+          "default_service": "MAVLINK2",
+          "note": "PA3 is the inverted RC input timer pin by default; USART2_RX on PA3 only as ALT(1) (BRD_ALT_CONFIG), so not counted as a free UART"
+        },
+        {
+          "port": "SERIAL3",
+          "label": "GPS",
+          "hw_uart": "USART3",
+          "interface": "UART",
+          "usable": true,
+          "default_service": "GPS_UART",
+          "note": ""
+        },
+        {
+          "port": "SERIAL4",
+          "label": "UART4",
+          "hw_uart": "UART4",
+          "interface": "UART",
+          "usable": true,
+          "default_service": null,
+          "note": "defaults.parm: SERIAL4_PROTOCOL -1 (None)"
+        },
+        {
+          "port": "SERIAL5",
+          "label": "DJI/VTX",
+          "hw_uart": "UART5",
+          "interface": "UART",
+          "usable": true,
+          "default_service": null,
+          "note": "hwdef comment: 'USART5 (DJI / VTX)'"
+        },
+        {
+          "port": "SERIAL6",
+          "label": "Onboard telemetry",
+          "hw_uart": "USART6",
+          "interface": "UART",
+          "usable": false,
+          "default_service": "MAVLINK2",
+          "note": "hwdef comment: 'UART6 (onboard Telemetry)', DEFAULT_SERIAL6_BAUD 115; defaults.parm SERIAL6_PROTOCOL 2; used by the onboard module"
+        }
+      ],
+      "services_excluded": [
+        "BATT_I2C_INA2XX"
+      ],
+      "notes": [
+        "STM32F405, FLASH_SIZE_KB 1024 -> HAL_PROGRAM_SIZE_LIMIT_KB 1024 (not > 1024).",
+        "Includes minimize_fpv_osd.inc -> minimize_common.inc: AP_BATTERY_BACKEND_DEFAULT_ENABLED 0 with only analog/ESC/sum/synthetic/SMBus re-enabled; AP_BATTERY_INA2XX_ENABLED needs backend default AND program size > 1024 -> INA2XX not built.",
+        "GPS: AP_GPS_BACKEND_DEFAULT_ENABLED 0 but uBlox (minimize_common.inc 30) and NMEA (minimize_fpv_osd.inc 11) re-enabled -> GPS_UART available.",
+        "No RC protocol overrides in hwdef or includes -> RC protocol drivers at their defaults (AP_RCPROTOCOL_BACKEND_DEFAULT_ENABLED, AP_RCProtocol_config.h).",
+        "No CAN pins defined -> can_ports 0 (DroneCAN services cannot be connected).",
+        "One I2C bus (I2C_ORDER I2C1), HAL_I2C_INTERNAL_MASK 0 -> external.",
+        "defaults.parm sets SERIAL1_PROTOCOL 23, SERIAL4_PROTOCOL -1, SERIAL6_PROTOCOL 2."
+      ],
+      "battery_inputs": [
+        {
+          "port": "BATT1",
+          "voltage_sens": "PC0 BATT_VOLTAGE_SENS",
+          "current_sens": "PC1 BATT_CURRENT_SENS",
+          "volt_pin": 10,
+          "curr_pin": 11,
+          "note": "HAL_BATT_VOLT_PIN 10, HAL_BATT_CURR_PIN 11, HAL_BATT_MONITOR_DEFAULT 4 (hwdef 75-77)"
+        }
+      ],
+      "sources": [
+        {
+          "file": "libraries/AP_HAL_ChibiOS/hwdef/SpeedyBeeF405WING/hwdef.dat",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "67-68",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_HAL_ChibiOS/hwdef/SpeedyBeeF405WING/hwdef.dat",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_HAL_ChibiOS/hwdef/SpeedyBeeF405WING/hwdef.dat",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "75-79",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_HAL_ChibiOS/hwdef/SpeedyBeeF405WING/hwdef.dat",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_HAL_ChibiOS/hwdef/SpeedyBeeF405WING/hwdef.dat",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "6,19",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_HAL_ChibiOS/hwdef/SpeedyBeeF405WING/hwdef.dat",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_HAL_ChibiOS/hwdef/SpeedyBeeF405WING/hwdef.dat",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "24-28",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_HAL_ChibiOS/hwdef/SpeedyBeeF405WING/hwdef.dat",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_HAL_ChibiOS/hwdef/SpeedyBeeF405WING/hwdef.dat",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "62-64",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_HAL_ChibiOS/hwdef/SpeedyBeeF405WING/hwdef.dat",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_HAL_ChibiOS/hwdef/SpeedyBeeF405WING/hwdef.dat",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "84-116",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_HAL_ChibiOS/hwdef/SpeedyBeeF405WING/hwdef.dat",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_HAL_ChibiOS/hwdef/SpeedyBeeF405WING/hwdef.dat",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "148",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_HAL_ChibiOS/hwdef/SpeedyBeeF405WING/hwdef.dat",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_HAL_ChibiOS/hwdef/SpeedyBeeF405WING/hwdef.dat",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "172",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_HAL_ChibiOS/hwdef/SpeedyBeeF405WING/hwdef.dat",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_HAL_ChibiOS/hwdef/SpeedyBeeF405WING/defaults.parm",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "5-8",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_HAL_ChibiOS/hwdef/SpeedyBeeF405WING/defaults.parm",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_HAL_ChibiOS/hwdef/include/minimize_fpv_osd.inc",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "11",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_HAL_ChibiOS/hwdef/include/minimize_fpv_osd.inc",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_HAL_ChibiOS/hwdef/include/minimize_common.inc",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "28-31,63-75",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_HAL_ChibiOS/hwdef/include/minimize_common.inc",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_BattMonitor/AP_BattMonitor_config.h",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "74-75",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_BattMonitor/AP_BattMonitor_config.h",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_GPS/AP_GPS_config.h",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "68-70,96-98",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_GPS/AP_GPS_config.h",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_RCProtocol/AP_RCProtocol_config.h",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "12-13,59-60",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_RCProtocol/AP_RCProtocol_config.h",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "37-38",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "60-61",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "73-74",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_HAL_ChibiOS/hwdef/scripts/chibios_hwdef.py",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "1022-1024,1034",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_HAL_ChibiOS/hwdef/scripts/chibios_hwdef.py",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_HAL/board/chibios.h",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "29-31",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_HAL/board/chibios.h",
+          "accessed": "2026-11-18"
+        }
+      ]
+    },
+    "fc_cubeblack": {
+      "target": "CubeBlack",
+      "target_in_release": true,
+      "can_ports": 2,
+      "i2c_ports": 1,
+      "serial_ports": [
+        {
+          "port": "SERIAL0",
+          "label": "USB",
+          "hw_uart": "OTG1",
+          "interface": "USB",
+          "usable": false,
+          "default_service": "MAVLINK2",
+          "note": ""
+        },
+        {
+          "port": "SERIAL1",
+          "label": "TELEM1",
+          "hw_uart": "USART2",
+          "interface": "UART",
+          "usable": true,
+          "default_service": "MAVLINK2",
+          "note": "RTS/CTS defined"
+        },
+        {
+          "port": "SERIAL2",
+          "label": "TELEM2",
+          "hw_uart": "USART3",
+          "interface": "UART",
+          "usable": true,
+          "default_service": "MAVLINK2",
+          "note": "RTS/CTS defined"
+        },
+        {
+          "port": "SERIAL3",
+          "label": "GPS1",
+          "hw_uart": "UART4",
+          "interface": "UART",
+          "usable": true,
+          "default_service": "GPS_UART",
+          "note": ""
+        },
+        {
+          "port": "SERIAL4",
+          "label": "GPS2",
+          "hw_uart": "UART8",
+          "interface": "UART",
+          "usable": true,
+          "default_service": "GPS_UART",
+          "note": "fmuv3 comment: 'serial4 GPS2'"
+        },
+        {
+          "port": "SERIAL5",
+          "label": null,
+          "hw_uart": "UART7",
+          "interface": "UART",
+          "usable": true,
+          "default_service": null,
+          "note": "fmuv3 comment: 'extra UART (usually RTOS debug console)'; physical label depends on the carrier board"
+        }
+      ],
+      "notes": [
+        "CubeBlack hwdef includes ../fmuv3/hwdef.dat (serial order, CAN, I2C come from fmuv3); STM32F427, FLASH_SIZE_KB 2048 -> HAL_PROGRAM_SIZE_LIMIT_KB 2048.",
+        "USART6 is the IOMCU link (IOMCU_UART), not a SERIALn port; the RC input pin is on the IOMCU.",
+        "I2C_ORDER I2C2 I2C1: I2C2 internal, I2C1 external -> one external bus.",
+        "SERIAL_ORDER has no OTG2, so HAL_OTG2_PROTOCOL SLCAN in CubeBlack/hwdef.dat does not add a SERIAL port.",
+        "defaults.parm contains battery calibration only; no SERIALn settings."
+      ],
+      "battery_inputs": [
+        {
+          "port": "BATT1",
+          "voltage_sens": "PA2 BATT_VOLTAGE_SENS",
+          "current_sens": "PA3 BATT_CURRENT_SENS",
+          "volt_pin": 2,
+          "curr_pin": 3,
+          "note": "fmuv3 HAL_BATT_VOLT_PIN 2, HAL_BATT_CURR_PIN 3 (fmuv3 441-442)"
+        },
+        {
+          "port": "BATT2",
+          "voltage_sens": null,
+          "current_sens": null,
+          "volt_pin": 13,
+          "curr_pin": 14,
+          "note": "CubeBlack defaults.parm BATT2_VOLT_PIN 13, BATT2_CURR_PIN 14; the MCU pins for analog pins 13/14 are not named in the hwdef files, so they are left empty"
+        }
+      ],
+      "sources": [
+        {
+          "file": "libraries/AP_HAL_ChibiOS/hwdef/fmuv3/hwdef.dat",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "187-188",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_HAL_ChibiOS/hwdef/fmuv3/hwdef.dat",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_HAL_ChibiOS/hwdef/fmuv3/hwdef.dat",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "440-444",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_HAL_ChibiOS/hwdef/fmuv3/hwdef.dat",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_HAL_ChibiOS/hwdef/fmuv3/hwdef.dat",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "360-361",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_HAL_ChibiOS/hwdef/fmuv3/hwdef.dat",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_HAL_ChibiOS/hwdef/CubeBlack/defaults.parm",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "2-3",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_HAL_ChibiOS/hwdef/CubeBlack/defaults.parm",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_HAL_ChibiOS/hwdef/CubeBlack/hwdef.dat",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "1-5",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_HAL_ChibiOS/hwdef/CubeBlack/hwdef.dat",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_HAL_ChibiOS/hwdef/CubeBlack/hwdef.dat",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "106-107",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_HAL_ChibiOS/hwdef/CubeBlack/hwdef.dat",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_HAL_ChibiOS/hwdef/fmuv3/hwdef.dat",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "45,82",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_HAL_ChibiOS/hwdef/fmuv3/hwdef.dat",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_HAL_ChibiOS/hwdef/fmuv3/hwdef.dat",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "108-132",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_HAL_ChibiOS/hwdef/fmuv3/hwdef.dat",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_HAL_ChibiOS/hwdef/fmuv3/hwdef.dat",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "135-138",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_HAL_ChibiOS/hwdef/fmuv3/hwdef.dat",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_HAL_ChibiOS/hwdef/fmuv3/hwdef.dat",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "175-177",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_HAL_ChibiOS/hwdef/fmuv3/hwdef.dat",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_HAL_ChibiOS/hwdef/fmuv3/hwdef.dat",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "240-250",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_HAL_ChibiOS/hwdef/fmuv3/hwdef.dat",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_HAL_ChibiOS/hwdef/fmuv3/hwdef.dat",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "298-313",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_HAL_ChibiOS/hwdef/fmuv3/hwdef.dat",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_HAL_ChibiOS/hwdef/fmuv3/hwdef.dat",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "336-338",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_HAL_ChibiOS/hwdef/fmuv3/hwdef.dat",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_HAL_ChibiOS/hwdef/fmuv3/hwdef.dat",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "350-352",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_HAL_ChibiOS/hwdef/fmuv3/hwdef.dat",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_HAL_ChibiOS/hwdef/CubeBlack/defaults.parm",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "1-7",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_HAL_ChibiOS/hwdef/CubeBlack/defaults.parm",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "37-38",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "47-48",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "60-61",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "73-74",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "86-87",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "99-100",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_HAL_ChibiOS/hwdef/scripts/chibios_hwdef.py",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "1022-1024,1034",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_HAL_ChibiOS/hwdef/scripts/chibios_hwdef.py",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_HAL/board/chibios.h",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "29-31",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_HAL/board/chibios.h",
+          "accessed": "2026-11-18"
+        }
+      ]
+    },
+    "fc_matek_f411wse": {
+      "target": null,
+      "target_in_release": false,
+      "can_ports": 0,
+      "i2c_ports": 0,
+      "serial_ports": [],
+      "notes": [
+        "No ArduPilot target for this board in Plane-4.7.2 (decision M1-FW3, option a): R7 -> Conflict.",
+        "hwdef folder at the commit (446 boards, listing not truncated): no folder containing 'F411' or 'WSE'; Matek folders are F405, F765, G474, H743, H7A3 and L431 families only.",
+        "hwdef/scripts at the commit: 30 MCU definition files; STM32F4 family F405, F407, F412, F413, F427, F469; no STM32F411, so no board with this MCU can be built from this release.",
+        "Datasheet fc_matek_f411wse.pdf: 'MCU: 100MHz STM32F411CEU6' (page 3); firmware named: INAV target MATEKF411SE (page 4).",
+        "No serial ports, CAN or I2C listed: without a target there is no port mapping in this release."
+      ],
+      "sources": [
+        {
+          "file": "libraries/AP_HAL_ChibiOS/hwdef",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": null,
+          "local_copy": "sources/evidence/hwdef_tree_fb773567.json",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_HAL_ChibiOS/hwdef/scripts",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": null,
+          "local_copy": "sources/evidence/hwdef_scripts_fb773567.json",
+          "accessed": "2026-11-18"
+        }
+      ]
+    }
+  },
+  "services": {
+    "MAVLINK1": {
+      "supported": true,
+      "interfaces": [
+        "UART"
+      ],
+      "exclusive_port": true,
+      "settings": [
+        {
+          "param": "SERIALn_PROTOCOL",
+          "value": 1
+        }
+      ],
+      "sources": [
+        {
+          "file": "libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "184-191",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_Vehicle/AP_Vehicle.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "286",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_Vehicle/AP_Vehicle.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_SerialManager/AP_SerialManager.h",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "40",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_SerialManager/AP_SerialManager.h",
+          "accessed": "2026-11-18"
+        }
+      ]
+    },
+    "MAVLINK2": {
+      "supported": true,
+      "interfaces": [
+        "UART"
+      ],
+      "exclusive_port": true,
+      "settings": [
+        {
+          "param": "SERIALn_PROTOCOL",
+          "value": 2
+        }
+      ],
+      "sources": [
+        {
+          "file": "libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "184-191",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_Vehicle/AP_Vehicle.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "286",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_Vehicle/AP_Vehicle.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_SerialManager/AP_SerialManager.h",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "41",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_SerialManager/AP_SerialManager.h",
+          "accessed": "2026-11-18"
+        }
+      ]
+    },
+    "GPS_UART": {
+      "supported": true,
+      "interfaces": [
+        "UART"
+      ],
+      "exclusive_port": true,
+      "settings": [
+        {
+          "param": "SERIALn_PROTOCOL",
+          "value": 5
+        },
+        {
+          "param": "GPS1_TYPE",
+          "value": 1
+        }
+      ],
+      "sources": [
+        {
+          "file": "libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "184-191",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_Vehicle/AP_Vehicle.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "286",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_Vehicle/AP_Vehicle.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_SerialManager/AP_SerialManager.h",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "44",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_SerialManager/AP_SerialManager.h",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_GPS/AP_GPS_Params.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "25-31",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_GPS/AP_GPS_Params.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_GPS/AP_GPS.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "280",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_GPS/AP_GPS.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "ArduPlane/Parameters.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "749",
+          "local_copy": "sources/Plane-4.7.2/ArduPlane/Parameters.cpp",
+          "accessed": "2026-11-18"
+        }
+      ],
+      "note": "GPS1_TYPE 1 = AUTO; 2 = uBlox and 5 = NMEA are also listed (AP_GPS_Params.cpp line 28)."
+    },
+    "DRONECAN_GPS": {
+      "supported": true,
+      "interfaces": [
+        "CAN"
+      ],
+      "exclusive_port": false,
+      "settings": [
+        {
+          "param": "CAN_P1_DRIVER",
+          "value": 1
+        },
+        {
+          "param": "CAN_D1_PROTOCOL",
+          "value": 1
+        },
+        {
+          "param": "GPS1_TYPE",
+          "value": 9
+        }
+      ],
+      "sources": [
+        {
+          "file": "libraries/AP_CANManager/AP_CANIfaceParams.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "23-29",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_CANManager/AP_CANIfaceParams.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_CANManager/AP_CANManager_CANDriver_Params.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "27-34",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_CANManager/AP_CANManager_CANDriver_Params.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_CANManager/AP_CANManager.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "53,71",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_CANManager/AP_CANManager.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "ArduPlane/Parameters.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "891",
+          "local_copy": "sources/Plane-4.7.2/ArduPlane/Parameters.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_GPS/AP_GPS_Params.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "25-31",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_GPS/AP_GPS_Params.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_GPS/AP_GPS.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "280",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_GPS/AP_GPS.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "ArduPlane/Parameters.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "749",
+          "local_copy": "sources/Plane-4.7.2/ArduPlane/Parameters.cpp",
+          "accessed": "2026-11-18"
+        }
+      ]
+    },
+    "RCIN_PPM": {
+      "supported": true,
+      "interfaces": [
+        "RCIN"
+      ],
+      "exclusive_port": true,
+      "settings": [
+        {
+          "param": "RC_PROTOCOLS",
+          "value": "bit 1"
+        }
+      ],
+      "sources": [
+        {
+          "file": "libraries/RC_Channel/RC_Channels_VarInfo.h",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "100-105",
+          "local_copy": "sources/Plane-4.7.2/libraries/RC_Channel/RC_Channels_VarInfo.h",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "ArduPlane/Parameters.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "1022",
+          "local_copy": "sources/Plane-4.7.2/ArduPlane/Parameters.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_RCProtocol/AP_RCProtocol.h",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "36-38",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_RCProtocol/AP_RCProtocol.h",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_RCProtocol/AP_RCProtocol_PPMSum.h",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "28",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_RCProtocol/AP_RCProtocol_PPMSum.h",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_RCProtocol/AP_RCProtocol_Backend.h",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "33-34",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_RCProtocol/AP_RCProtocol_Backend.h",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_RCProtocol/AP_RCProtocol.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "161,201,245,266,282,359,384",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_RCProtocol/AP_RCProtocol.cpp",
+          "accessed": "2026-11-18"
+        }
+      ],
+      "docs": [
+        {
+          "url": "https://ardupilot.org/plane/docs/common-rc-systems.html",
+          "title": "Radio Control Systems — Plane documentation",
+          "accessed": "2026-11-20",
+          "quote": "These receivers are usually connected to the RCin or SBUS input pin on the autopilot."
+        },
+        {
+          "url": "https://ardupilot.org/plane/docs/common-rc-systems.html",
+          "title": "Radio Control Systems — Plane documentation",
+          "accessed": "2026-11-20",
+          "quote": "any UART RX input will auto-detect all the protocols (except PPM, or SRXL2/CRSF/ELRS which also require connection of the UART's TX pin)"
+        }
+      ],
+      "note": "Dedicated RCIN pin only. RC_PROTOCOLS default 1 = all protocols enabled. Pulse decoding only (process_pulse); not decoded on a UART."
+    },
+    "RCIN_IBUS": {
+      "supported": true,
+      "interfaces": [
+        "RCIN",
+        "UART"
+      ],
+      "exclusive_port": true,
+      "settings": [
+        {
+          "param": "RC_PROTOCOLS",
+          "value": "bit 2"
+        },
+        {
+          "param": "SERIALn_PROTOCOL",
+          "value": 23
+        }
+      ],
+      "sources": [
+        {
+          "file": "libraries/RC_Channel/RC_Channels_VarInfo.h",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "100-105",
+          "local_copy": "sources/Plane-4.7.2/libraries/RC_Channel/RC_Channels_VarInfo.h",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "ArduPlane/Parameters.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "1022",
+          "local_copy": "sources/Plane-4.7.2/ArduPlane/Parameters.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_RCProtocol/AP_RCProtocol.h",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "39-41",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_RCProtocol/AP_RCProtocol.h",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_RCProtocol/AP_RCProtocol_IBUS.h",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "35-36",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_RCProtocol/AP_RCProtocol_IBUS.h",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_RCProtocol/AP_RCProtocol_Backend.h",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "33-34",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_RCProtocol/AP_RCProtocol_Backend.h",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_RCProtocol/AP_RCProtocol.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "161,201,245,266,282,359,384",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_RCProtocol/AP_RCProtocol.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "184-191",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_Vehicle/AP_Vehicle.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "286",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_Vehicle/AP_Vehicle.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_SerialManager/AP_SerialManager.h",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "62",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_SerialManager/AP_SerialManager.h",
+          "accessed": "2026-11-18"
+        }
+      ],
+      "docs": [
+        {
+          "url": "https://ardupilot.org/plane/docs/common-rc-systems.html",
+          "title": "Radio Control Systems — Plane documentation",
+          "accessed": "2026-11-20",
+          "quote": "These receivers are usually connected to the RCin or SBUS input pin on the autopilot."
+        },
+        {
+          "url": "https://ardupilot.org/plane/docs/common-rc-systems.html",
+          "title": "Radio Control Systems — Plane documentation",
+          "accessed": "2026-11-20",
+          "quote": "any UART RX input will auto-detect all the protocols (except PPM, or SRXL2/CRSF/ELRS which also require connection of the UART's TX pin)"
+        }
+      ],
+      "note": "On a UART: SERIALn_PROTOCOL = 23 (RCIN). On the dedicated RCIN pin no SERIAL port is used. RC_PROTOCOLS default 1 = all protocols enabled."
+    },
+    "RCIN_SBUS": {
+      "supported": true,
+      "interfaces": [
+        "RCIN",
+        "UART"
+      ],
+      "exclusive_port": true,
+      "settings": [
+        {
+          "param": "RC_PROTOCOLS",
+          "value": "bit 3"
+        },
+        {
+          "param": "SERIALn_PROTOCOL",
+          "value": 23
+        }
+      ],
+      "sources": [
+        {
+          "file": "libraries/RC_Channel/RC_Channels_VarInfo.h",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "100-105",
+          "local_copy": "sources/Plane-4.7.2/libraries/RC_Channel/RC_Channels_VarInfo.h",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "ArduPlane/Parameters.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "1022",
+          "local_copy": "sources/Plane-4.7.2/ArduPlane/Parameters.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_RCProtocol/AP_RCProtocol.h",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "42-44",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_RCProtocol/AP_RCProtocol.h",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_RCProtocol/AP_RCProtocol_SBUS.h",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "30-31",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_RCProtocol/AP_RCProtocol_SBUS.h",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_RCProtocol/AP_RCProtocol_Backend.h",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "33-34",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_RCProtocol/AP_RCProtocol_Backend.h",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_RCProtocol/AP_RCProtocol.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "161,201,245,266,282,359,384",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_RCProtocol/AP_RCProtocol.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "184-191",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_Vehicle/AP_Vehicle.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "286",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_Vehicle/AP_Vehicle.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_SerialManager/AP_SerialManager.h",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "62",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_SerialManager/AP_SerialManager.h",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "275-281",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "accessed": "2026-11-18"
+        }
+      ],
+      "docs": [
+        {
+          "url": "https://ardupilot.org/plane/docs/common-rc-systems.html",
+          "title": "Radio Control Systems — Plane documentation",
+          "accessed": "2026-11-20",
+          "quote": "These receivers are usually connected to the RCin or SBUS input pin on the autopilot."
+        },
+        {
+          "url": "https://ardupilot.org/plane/docs/common-rc-systems.html",
+          "title": "Radio Control Systems — Plane documentation",
+          "accessed": "2026-11-20",
+          "quote": "any UART RX input will auto-detect all the protocols (except PPM, or SRXL2/CRSF/ELRS which also require connection of the UART's TX pin)"
+        }
+      ],
+      "note": "On a UART: SERIALn_PROTOCOL = 23 (RCIN). On the dedicated RCIN pin no SERIAL port is used. RC_PROTOCOLS default 1 = all protocols enabled. Inverted SBUS on a UART may need SERIALn_OPTIONS bit 0 (InvertRX), board dependent (AP_SerialManager.cpp line 278)."
+    },
+    "RCIN_DSM": {
+      "supported": true,
+      "interfaces": [
+        "RCIN",
+        "UART"
+      ],
+      "exclusive_port": true,
+      "settings": [
+        {
+          "param": "RC_PROTOCOLS",
+          "value": "bit 5"
+        },
+        {
+          "param": "SERIALn_PROTOCOL",
+          "value": 23
+        }
+      ],
+      "sources": [
+        {
+          "file": "libraries/RC_Channel/RC_Channels_VarInfo.h",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "100-105",
+          "local_copy": "sources/Plane-4.7.2/libraries/RC_Channel/RC_Channels_VarInfo.h",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "ArduPlane/Parameters.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "1022",
+          "local_copy": "sources/Plane-4.7.2/ArduPlane/Parameters.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_RCProtocol/AP_RCProtocol.h",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "48-50",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_RCProtocol/AP_RCProtocol.h",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_RCProtocol/AP_RCProtocol_DSM.h",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "33-34",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_RCProtocol/AP_RCProtocol_DSM.h",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_RCProtocol/AP_RCProtocol_Backend.h",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "33-34",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_RCProtocol/AP_RCProtocol_Backend.h",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_RCProtocol/AP_RCProtocol.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "161,201,245,266,282,359,384",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_RCProtocol/AP_RCProtocol.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "184-191",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_Vehicle/AP_Vehicle.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "286",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_Vehicle/AP_Vehicle.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_SerialManager/AP_SerialManager.h",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "62",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_SerialManager/AP_SerialManager.h",
+          "accessed": "2026-11-18"
+        }
+      ],
+      "docs": [
+        {
+          "url": "https://ardupilot.org/plane/docs/common-rc-systems.html",
+          "title": "Radio Control Systems — Plane documentation",
+          "accessed": "2026-11-20",
+          "quote": "For autopilots that do not provide a separate DSM input, these can be connected as above."
+        },
+        {
+          "url": "https://ardupilot.org/plane/docs/common-rc-systems.html",
+          "title": "Radio Control Systems — Plane documentation",
+          "accessed": "2026-11-20",
+          "quote": "any UART RX input will auto-detect all the protocols (except PPM, or SRXL2/CRSF/ELRS which also require connection of the UART's TX pin)"
+        }
+      ],
+      "note": "On a UART: SERIALn_PROTOCOL = 23 (RCIN). On the dedicated RCIN pin no SERIAL port is used. RC_PROTOCOLS default 1 = all protocols enabled."
+    },
+    "RCIN_SRXL2": {
+      "supported": true,
+      "interfaces": [
+        "UART"
+      ],
+      "exclusive_port": true,
+      "settings": [
+        {
+          "param": "RC_PROTOCOLS",
+          "value": "bit 8"
+        },
+        {
+          "param": "SERIALn_PROTOCOL",
+          "value": 23
+        }
+      ],
+      "sources": [
+        {
+          "file": "libraries/RC_Channel/RC_Channels_VarInfo.h",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "100-105",
+          "local_copy": "sources/Plane-4.7.2/libraries/RC_Channel/RC_Channels_VarInfo.h",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "ArduPlane/Parameters.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "1022",
+          "local_copy": "sources/Plane-4.7.2/ArduPlane/Parameters.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_RCProtocol/AP_RCProtocol.h",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "57-59",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_RCProtocol/AP_RCProtocol.h",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_RCProtocol/AP_RCProtocol_SRXL2.h",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "33",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_RCProtocol/AP_RCProtocol_SRXL2.h",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_RCProtocol/AP_RCProtocol_Backend.h",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "33-34",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_RCProtocol/AP_RCProtocol_Backend.h",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_RCProtocol/AP_RCProtocol.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "161,201,245,266,282,359,384",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_RCProtocol/AP_RCProtocol.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "184-191",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_Vehicle/AP_Vehicle.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "286",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_Vehicle/AP_Vehicle.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_SerialManager/AP_SerialManager.h",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "62",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_SerialManager/AP_SerialManager.h",
+          "accessed": "2026-11-18"
+        }
+      ],
+      "docs": [
+        {
+          "url": "https://ardupilot.org/plane/docs/common-rc-systems.html",
+          "title": "Radio Control Systems — Plane documentation",
+          "accessed": "2026-11-20",
+          "quote": "Some protocols, most notably SRXL2, CRSF, and ELRS, require a full UART connection."
+        },
+        {
+          "url": "https://ardupilot.org/plane/docs/common-rc-systems.html",
+          "title": "Radio Control Systems — Plane documentation",
+          "accessed": "2026-11-20",
+          "quote": "These bi-directional protocols require the use of a Serial Port."
+        }
+      ],
+      "note": "On a UART: SERIALn_PROTOCOL = 23 (RCIN). On the dedicated RCIN pin no SERIAL port is used. RC_PROTOCOLS default 1 = all protocols enabled. Byte decoding only (process_byte): UART. Bi-directional."
+    },
+    "RCIN_CRSF": {
+      "supported": true,
+      "interfaces": [
+        "UART"
+      ],
+      "exclusive_port": true,
+      "settings": [
+        {
+          "param": "RC_PROTOCOLS",
+          "value": "bit 9"
+        },
+        {
+          "param": "SERIALn_PROTOCOL",
+          "value": 23
+        }
+      ],
+      "sources": [
+        {
+          "file": "libraries/RC_Channel/RC_Channels_VarInfo.h",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "100-105",
+          "local_copy": "sources/Plane-4.7.2/libraries/RC_Channel/RC_Channels_VarInfo.h",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "ArduPlane/Parameters.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "1022",
+          "local_copy": "sources/Plane-4.7.2/ArduPlane/Parameters.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_RCProtocol/AP_RCProtocol.h",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "60-62",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_RCProtocol/AP_RCProtocol.h",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_RCProtocol/AP_RCProtocol_CRSF.h",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "43",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_RCProtocol/AP_RCProtocol_CRSF.h",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_RCProtocol/AP_RCProtocol_Backend.h",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "33-34",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_RCProtocol/AP_RCProtocol_Backend.h",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_RCProtocol/AP_RCProtocol.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "161,201,245,266,282,359,384",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_RCProtocol/AP_RCProtocol.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "184-191",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_Vehicle/AP_Vehicle.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "286",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_Vehicle/AP_Vehicle.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_SerialManager/AP_SerialManager.h",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "62",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_SerialManager/AP_SerialManager.h",
+          "accessed": "2026-11-18"
+        }
+      ],
+      "docs": [
+        {
+          "url": "https://ardupilot.org/plane/docs/common-rc-systems.html",
+          "title": "Radio Control Systems — Plane documentation",
+          "accessed": "2026-11-20",
+          "quote": "Some protocols, most notably SRXL2, CRSF, and ELRS, require a full UART connection."
+        },
+        {
+          "url": "https://ardupilot.org/plane/docs/common-tbs-rc.html",
+          "title": "Crossfire and ELRS RC Systems — Plane documentation",
+          "accessed": "2026-11-20",
+          "quote": "Currently a full-duplex UART connection is required."
+        },
+        {
+          "url": "https://ardupilot.org/plane/docs/common-tbs-rc.html",
+          "title": "Crossfire and ELRS RC Systems — Plane documentation",
+          "accessed": "2026-11-20",
+          "quote": "ELRS (ExpressLRS) RC systems use the CRSF protocol"
+        }
+      ],
+      "note": "On a UART: SERIALn_PROTOCOL = 23 (RCIN). On the dedicated RCIN pin no SERIAL port is used. RC_PROTOCOLS default 1 = all protocols enabled. Byte decoding only (process_byte): full-duplex UART. ELRS receivers use the CRSF protocol (ArduPilot docs, see docs). Through the RCIN pin such a receiver must output SBUS."
+    },
+    "RCIN_FPORT": {
+      "supported": true,
+      "interfaces": [
+        "RCIN",
+        "UART"
+      ],
+      "exclusive_port": true,
+      "settings": [
+        {
+          "param": "RC_PROTOCOLS",
+          "value": "bit 11"
+        },
+        {
+          "param": "SERIALn_PROTOCOL",
+          "value": 23
+        }
+      ],
+      "sources": [
+        {
+          "file": "libraries/RC_Channel/RC_Channels_VarInfo.h",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "100-105",
+          "local_copy": "sources/Plane-4.7.2/libraries/RC_Channel/RC_Channels_VarInfo.h",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "ArduPlane/Parameters.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "1022",
+          "local_copy": "sources/Plane-4.7.2/ArduPlane/Parameters.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_RCProtocol/AP_RCProtocol.h",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "66-68",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_RCProtocol/AP_RCProtocol.h",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_RCProtocol/AP_RCProtocol_FPort.h",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "35-36",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_RCProtocol/AP_RCProtocol_FPort.h",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_RCProtocol/AP_RCProtocol_Backend.h",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "33-34",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_RCProtocol/AP_RCProtocol_Backend.h",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_RCProtocol/AP_RCProtocol.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "161,201,245,266,282,359,384",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_RCProtocol/AP_RCProtocol.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "184-191",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_Vehicle/AP_Vehicle.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "286",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_Vehicle/AP_Vehicle.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_SerialManager/AP_SerialManager.h",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "62",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_SerialManager/AP_SerialManager.h",
+          "accessed": "2026-11-18"
+        }
+      ],
+      "docs": [
+        {
+          "url": "https://ardupilot.org/plane/docs/common-rc-systems.html",
+          "title": "Radio Control Systems — Plane documentation",
+          "accessed": "2026-11-20",
+          "quote": "The RC portion can be decoded when attached to an autopilot as if it were SBus, but the embedded telemetry would be lost."
+        },
+        {
+          "url": "https://ardupilot.org/plane/docs/common-rc-systems.html",
+          "title": "Radio Control Systems — Plane documentation",
+          "accessed": "2026-11-20",
+          "quote": "other protocols that also provide telemetry, like FPort, would generally require a bi-directional half-duplex connection in order to obtain telemetry."
+        }
+      ],
+      "note": "On a UART: SERIALn_PROTOCOL = 23 (RCIN). On the dedicated RCIN pin no SERIAL port is used. RC_PROTOCOLS default 1 = all protocols enabled. RCIN pin decodes the RC part like SBUS (telemetry lost); telemetry needs a half-duplex UART."
+    },
+    "RCIN_GHST": {
+      "supported": true,
+      "interfaces": [
+        "UART"
+      ],
+      "exclusive_port": true,
+      "settings": [
+        {
+          "param": "RC_PROTOCOLS",
+          "value": "bit 15"
+        },
+        {
+          "param": "SERIALn_PROTOCOL",
+          "value": 23
+        }
+      ],
+      "sources": [
+        {
+          "file": "libraries/RC_Channel/RC_Channels_VarInfo.h",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "100-105",
+          "local_copy": "sources/Plane-4.7.2/libraries/RC_Channel/RC_Channels_VarInfo.h",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "ArduPlane/Parameters.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "1022",
+          "local_copy": "sources/Plane-4.7.2/ArduPlane/Parameters.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_RCProtocol/AP_RCProtocol.h",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "78-80",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_RCProtocol/AP_RCProtocol.h",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_RCProtocol/AP_RCProtocol_GHST.h",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "38",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_RCProtocol/AP_RCProtocol_GHST.h",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_RCProtocol/AP_RCProtocol_Backend.h",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "33-34",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_RCProtocol/AP_RCProtocol_Backend.h",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_RCProtocol/AP_RCProtocol.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "161,201,245,266,282,359,384",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_RCProtocol/AP_RCProtocol.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "184-191",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_Vehicle/AP_Vehicle.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "286",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_Vehicle/AP_Vehicle.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_SerialManager/AP_SerialManager.h",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "62",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_SerialManager/AP_SerialManager.h",
+          "accessed": "2026-11-18"
+        }
+      ],
+      "docs": [
+        {
+          "url": "https://ardupilot.org/plane/docs/common-rc-systems.html",
+          "title": "Radio Control Systems — Plane documentation",
+          "accessed": "2026-11-20",
+          "quote": "This requires a connection to a full UART port via its TX pin."
+        }
+      ],
+      "note": "On a UART: SERIALn_PROTOCOL = 23 (RCIN). On the dedicated RCIN pin no SERIAL port is used. RC_PROTOCOLS default 1 = all protocols enabled. Byte decoding only (process_byte): UART via its TX pin, half-duplex (SERIALn_OPTIONS 4)."
+    },
+    "BATT_ANALOG": {
+      "supported": true,
+      "interfaces": [
+        "ANALOG"
+      ],
+      "exclusive_port": false,
+      "settings": [
+        {
+          "param": "BATT_MONITOR",
+          "value": 4
+        }
+      ],
+      "sources": [
+        {
+          "file": "libraries/AP_BattMonitor/AP_BattMonitor_Params.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "21-25,27",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_BattMonitor/AP_BattMonitor_Params.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "ArduPlane/Parameters.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "882",
+          "local_copy": "sources/Plane-4.7.2/ArduPlane/Parameters.cpp",
+          "accessed": "2026-11-18"
+        }
+      ],
+      "note": "4 = Analog Voltage and Current (3 = voltage only)."
+    },
+    "BATT_DRONECAN": {
+      "supported": true,
+      "interfaces": [
+        "CAN"
+      ],
+      "exclusive_port": false,
+      "settings": [
+        {
+          "param": "CAN_P1_DRIVER",
+          "value": 1
+        },
+        {
+          "param": "CAN_D1_PROTOCOL",
+          "value": 1
+        },
+        {
+          "param": "BATT_MONITOR",
+          "value": 8
+        }
+      ],
+      "sources": [
+        {
+          "file": "libraries/AP_CANManager/AP_CANIfaceParams.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "23-29",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_CANManager/AP_CANIfaceParams.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_CANManager/AP_CANManager_CANDriver_Params.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "27-34",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_CANManager/AP_CANManager_CANDriver_Params.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_CANManager/AP_CANManager.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "53,71",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_CANManager/AP_CANManager.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "ArduPlane/Parameters.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "891",
+          "local_copy": "sources/Plane-4.7.2/ArduPlane/Parameters.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_BattMonitor/AP_BattMonitor_Params.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "21-25,31",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_BattMonitor/AP_BattMonitor_Params.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "ArduPlane/Parameters.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "882",
+          "local_copy": "sources/Plane-4.7.2/ArduPlane/Parameters.cpp",
+          "accessed": "2026-11-18"
+        }
+      ],
+      "note": "8 = DroneCAN-BatteryInfo."
+    },
+    "BATT_I2C_INA2XX": {
+      "supported": true,
+      "interfaces": [
+        "I2C"
+      ],
+      "exclusive_port": false,
+      "settings": [
+        {
+          "param": "BATT_MONITOR",
+          "value": 21
+        }
+      ],
+      "sources": [
+        {
+          "file": "libraries/AP_BattMonitor/AP_BattMonitor_Params.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "21-25,44",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_BattMonitor/AP_BattMonitor_Params.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "ArduPlane/Parameters.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "882",
+          "local_copy": "sources/Plane-4.7.2/ArduPlane/Parameters.cpp",
+          "accessed": "2026-11-18"
+        }
+      ],
+      "note": "21 = INA2XX (INA226 INA228 INA238 INA231 INA260)."
+    }
+  },
+  "peripheral_drivers": {
+    "UBLOX": {
+      "services": [
+        "GPS_UART"
+      ],
+      "driver_in_release": true,
+      "drivers": [
+        "libraries/AP_GPS/AP_GPS_UBLOX.cpp"
+      ],
+      "sources": [
+        {
+          "file": "libraries/AP_GPS/AP_GPS_UBLOX.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "21-23",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_GPS/AP_GPS_UBLOX.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_GPS/AP_GPS_Params.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "25-31",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_GPS/AP_GPS_Params.cpp",
+          "accessed": "2026-11-18"
+        }
+      ],
+      "note": "u-blox GPS driver, build guard AP_GPS_UBLOX_ENABLED. GPS1_TYPE 1 (AUTO) or 2 (uBlox)."
+    },
+    "DRONECAN_GPS": {
+      "services": [
+        "DRONECAN_GPS"
+      ],
+      "driver_in_release": true,
+      "drivers": [
+        "libraries/AP_GPS/AP_GPS_DroneCAN.cpp"
+      ],
+      "sources": [
+        {
+          "file": "libraries/AP_GPS/AP_GPS_DroneCAN.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "19-21",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_GPS/AP_GPS_DroneCAN.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_GPS/AP_GPS_Params.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "25-31",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_GPS/AP_GPS_Params.cpp",
+          "accessed": "2026-11-18"
+        }
+      ],
+      "note": "DroneCAN GPS driver, build guard AP_GPS_DRONECAN_ENABLED. GPS1_TYPE 9; needs a board with CAN."
+    },
+    "RC_SBUS": {
+      "services": [
+        "RCIN_SBUS"
+      ],
+      "driver_in_release": true,
+      "drivers": [
+        "libraries/AP_RCProtocol/AP_RCProtocol_SBUS.cpp"
+      ],
+      "sources": [
+        {
+          "file": "libraries/AP_RCProtocol/AP_RCProtocol_SBUS.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "54-58",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_RCProtocol/AP_RCProtocol_SBUS.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/RC_Channel/RC_Channels_VarInfo.h",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "100-105",
+          "local_copy": "sources/Plane-4.7.2/libraries/RC_Channel/RC_Channels_VarInfo.h",
+          "accessed": "2026-11-18"
+        }
+      ],
+      "note": "SBUS protocol driver, build guard AP_RCPROTOCOL_SBUS_ENABLED."
+    },
+    "RC_CRSF": {
+      "services": [
+        "RCIN_CRSF"
+      ],
+      "driver_in_release": true,
+      "drivers": [
+        "libraries/AP_RCProtocol/AP_RCProtocol_CRSF.cpp"
+      ],
+      "sources": [
+        {
+          "file": "libraries/AP_RCProtocol/AP_RCProtocol_CRSF.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "20-22",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_RCProtocol/AP_RCProtocol_CRSF.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/RC_Channel/RC_Channels_VarInfo.h",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "100-105",
+          "local_copy": "sources/Plane-4.7.2/libraries/RC_Channel/RC_Channels_VarInfo.h",
+          "accessed": "2026-11-18"
+        }
+      ],
+      "note": "CRSF protocol driver (also used by ExpressLRS receivers), build guard AP_RCPROTOCOL_CRSF_ENABLED."
+    },
+    "RC_IBUS": {
+      "services": [
+        "RCIN_IBUS"
+      ],
+      "driver_in_release": true,
+      "drivers": [
+        "libraries/AP_RCProtocol/AP_RCProtocol_IBUS.cpp"
+      ],
+      "sources": [
+        {
+          "file": "libraries/AP_RCProtocol/AP_RCProtocol_IBUS.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "17-19",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_RCProtocol/AP_RCProtocol_IBUS.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/RC_Channel/RC_Channels_VarInfo.h",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "100-105",
+          "local_copy": "sources/Plane-4.7.2/libraries/RC_Channel/RC_Channels_VarInfo.h",
+          "accessed": "2026-11-18"
+        }
+      ],
+      "note": "i-BUS protocol driver, build guard AP_RCPROTOCOL_IBUS_ENABLED."
+    },
+    "RC_PPM": {
+      "services": [
+        "RCIN_PPM"
+      ],
+      "driver_in_release": true,
+      "drivers": [
+        "libraries/AP_RCProtocol/AP_RCProtocol_PPMSum.cpp"
+      ],
+      "sources": [
+        {
+          "file": "libraries/AP_RCProtocol/AP_RCProtocol_PPMSum.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "18-20",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_RCProtocol/AP_RCProtocol_PPMSum.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/RC_Channel/RC_Channels_VarInfo.h",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "100-105",
+          "local_copy": "sources/Plane-4.7.2/libraries/RC_Channel/RC_Channels_VarInfo.h",
+          "accessed": "2026-11-18"
+        }
+      ],
+      "note": "PPM-sum protocol driver, build guard AP_RCPROTOCOL_PPMSUM_ENABLED."
+    },
+    "BATT_ANALOG": {
+      "services": [
+        "BATT_ANALOG"
+      ],
+      "driver_in_release": true,
+      "drivers": [
+        "libraries/AP_BattMonitor/AP_BattMonitor_Analog.cpp"
+      ],
+      "sources": [
+        {
+          "file": "libraries/AP_BattMonitor/AP_BattMonitor_Analog.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "1-3",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_BattMonitor/AP_BattMonitor_Analog.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_BattMonitor/AP_BattMonitor_Params.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "21-25,27",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_BattMonitor/AP_BattMonitor_Params.cpp",
+          "accessed": "2026-11-18"
+        }
+      ],
+      "note": "Analog battery monitor driver, build guard AP_BATTERY_ANALOG_ENABLED. BATT_MONITOR 4."
+    },
+    "MAVLINK_TRANSPARENT": {
+      "services": [
+        "MAVLINK1",
+        "MAVLINK2"
+      ],
+      "driver_in_release": true,
+      "drivers": [],
+      "sources": [
+        {
+          "file": "libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "184-191",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_SerialManager/AP_SerialManager.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_Vehicle/AP_Vehicle.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "286",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_Vehicle/AP_Vehicle.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_SerialManager/AP_SerialManager.h",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "40-41",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_SerialManager/AP_SerialManager.h",
+          "accessed": "2026-11-18"
+        }
+      ],
+      "note": "Transparent serial telemetry modems: the FC speaks MAVLink over the UART; no device-specific driver. Support = SERIALn_PROTOCOL MAVLink1/2."
+    },
+    "RC_DSM": {
+      "services": [
+        "RCIN_DSM"
+      ],
+      "driver_in_release": true,
+      "drivers": [
+        "libraries/AP_RCProtocol/AP_RCProtocol_DSM.cpp"
+      ],
+      "sources": [
+        {
+          "file": "libraries/AP_RCProtocol/AP_RCProtocol_DSM.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "21-23",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_RCProtocol/AP_RCProtocol_DSM.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/RC_Channel/RC_Channels_VarInfo.h",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "100-105",
+          "local_copy": "sources/Plane-4.7.2/libraries/RC_Channel/RC_Channels_VarInfo.h",
+          "accessed": "2026-11-18"
+        }
+      ],
+      "note": "DSM protocol driver, build guard AP_RCPROTOCOL_DSM_ENABLED."
+    },
+    "RC_SRXL2": {
+      "services": [
+        "RCIN_SRXL2"
+      ],
+      "driver_in_release": true,
+      "drivers": [
+        "libraries/AP_RCProtocol/AP_RCProtocol_SRXL2.cpp"
+      ],
+      "sources": [
+        {
+          "file": "libraries/AP_RCProtocol/AP_RCProtocol_SRXL2.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "20-22",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_RCProtocol/AP_RCProtocol_SRXL2.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/RC_Channel/RC_Channels_VarInfo.h",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "100-105",
+          "local_copy": "sources/Plane-4.7.2/libraries/RC_Channel/RC_Channels_VarInfo.h",
+          "accessed": "2026-11-18"
+        }
+      ],
+      "note": "SRXL2 protocol driver, build guard AP_RCPROTOCOL_SRXL2_ENABLED."
+    },
+    "RC_FPORT": {
+      "services": [
+        "RCIN_FPORT"
+      ],
+      "driver_in_release": true,
+      "drivers": [
+        "libraries/AP_RCProtocol/AP_RCProtocol_FPort.cpp"
+      ],
+      "sources": [
+        {
+          "file": "libraries/AP_RCProtocol/AP_RCProtocol_FPort.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "20-22",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_RCProtocol/AP_RCProtocol_FPort.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/RC_Channel/RC_Channels_VarInfo.h",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "100-105",
+          "local_copy": "sources/Plane-4.7.2/libraries/RC_Channel/RC_Channels_VarInfo.h",
+          "accessed": "2026-11-18"
+        }
+      ],
+      "note": "FPort protocol driver, build guard AP_RCPROTOCOL_FPORT_ENABLED."
+    },
+    "RC_GHST": {
+      "services": [
+        "RCIN_GHST"
+      ],
+      "driver_in_release": true,
+      "drivers": [
+        "libraries/AP_RCProtocol/AP_RCProtocol_GHST.cpp"
+      ],
+      "sources": [
+        {
+          "file": "libraries/AP_RCProtocol/AP_RCProtocol_GHST.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "20-22",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_RCProtocol/AP_RCProtocol_GHST.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/RC_Channel/RC_Channels_VarInfo.h",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "100-105",
+          "local_copy": "sources/Plane-4.7.2/libraries/RC_Channel/RC_Channels_VarInfo.h",
+          "accessed": "2026-11-18"
+        }
+      ],
+      "note": "Ghost protocol driver, build guard AP_RCPROTOCOL_GHST_ENABLED."
+    },
+    "BATT_DRONECAN": {
+      "services": [
+        "BATT_DRONECAN"
+      ],
+      "driver_in_release": true,
+      "drivers": [
+        "libraries/AP_BattMonitor/AP_BattMonitor_DroneCAN.cpp"
+      ],
+      "sources": [
+        {
+          "file": "libraries/AP_BattMonitor/AP_BattMonitor_DroneCAN.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "1-3",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_BattMonitor/AP_BattMonitor_DroneCAN.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_BattMonitor/AP_BattMonitor_Params.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "21-25,31",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_BattMonitor/AP_BattMonitor_Params.cpp",
+          "accessed": "2026-11-18"
+        }
+      ],
+      "note": "DroneCAN BatteryInfo driver, build guard AP_BATTERY_UAVCAN_BATTERYINFO_ENABLED. BATT_MONITOR 8; needs a board with CAN."
+    },
+    "BATT_INA2XX": {
+      "services": [
+        "BATT_I2C_INA2XX"
+      ],
+      "driver_in_release": true,
+      "drivers": [
+        "libraries/AP_BattMonitor/AP_BattMonitor_INA2xx.cpp"
+      ],
+      "sources": [
+        {
+          "file": "libraries/AP_BattMonitor/AP_BattMonitor_INA2xx.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "1-3",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_BattMonitor/AP_BattMonitor_INA2xx.cpp",
+          "accessed": "2026-11-18"
+        },
+        {
+          "file": "libraries/AP_BattMonitor/AP_BattMonitor_Params.cpp",
+          "tag": "Plane-4.7.2",
+          "commit": "fb773567896014da007bca58358704d4a0d8516f",
+          "lines": "21-25,44",
+          "local_copy": "sources/Plane-4.7.2/libraries/AP_BattMonitor/AP_BattMonitor_Params.cpp",
+          "accessed": "2026-11-18"
+        }
+      ],
+      "note": "INA2XX I2C power monitor driver, build guard AP_BATTERY_INA2XX_ENABLED (also needs program size > 1024 KB; excluded on SpeedyBee, see boards). BATT_MONITOR 21."
+    }
+  }
+}

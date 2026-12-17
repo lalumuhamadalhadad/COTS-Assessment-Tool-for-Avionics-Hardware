@@ -1,0 +1,475 @@
+{
+  "component_id": "fc_speedybee_f405wing",
+  "version": 3,
+  "component_type": "flight_controller",
+  "manufacturer": "SpeedyBee",
+  "product": "Flight Controller",
+  "document": {
+    "file": "fc_speedybee_f405wing.pdf",
+    "sha256": "9a4b5bd36013d433597b5c382142b3745eccc2459c0d38229d5504e00690219a",
+    "source_url": "https://yourfpv.co.uk/wp-content/uploads/2023/06/SpeedyBee_F405_WING_APP_Manual_V1.1-EN.pdf",
+    "downloaded_on": "2026-11-18",
+    "source_type": "native_pdf"
+  },
+  "extraction": {
+    "run_id": "2026-11-26T05-59-22Z_fc_speedybee_f405wing",
+    "model_id": "gemini-3.8-flash",
+    "model_version": "gemini-3.8-flash",
+    "prompt_version": "v1.2",
+    "attempts": 1,
+    "schema_valid": true,
+    "manual_fill": false,
+    "latency_s": 31.478,
+    "tokens_in": 4038,
+    "tokens_out": 1213,
+    "cost_usd": 0.016555
+  },
+  "fields": {
+    "supply_voltage": {
+      "model": {
+        "value": "7..36",
+        "unit": "V",
+        "page": 2,
+        "evidence": "Input voltage range 7~36V (2~6S LiPo)"
+      },
+      "final": {
+        "value": "7..36",
+        "unit": "V",
+        "pages": [
+          2
+        ],
+        "evidence": "Input voltage range 7~36V (2~6S LiPo)"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "max_continuous_current": {
+      "model": {
+        "value": "90",
+        "unit": "A",
+        "page": 2,
+        "evidence": "90A continuous, 215A peak Connect to FC board Current"
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "90A continuous, 215A peak\" (p.2) is Battery Current Sensor rating, not FC consumption",
+      "na_source": null
+    },
+    "burst_current": {
+      "model": {
+        "value": "215",
+        "unit": "A",
+        "page": 2,
+        "evidence": "90A continuous, 215A peak Connect to FC board Current"
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "reviewer"
+    },
+    "logic_level": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "uart_count": {
+      "model": {
+        "value": "6",
+        "unit": null,
+        "page": 2,
+        "evidence": "UART 6 sets(USART1, USART2, USART3, UART4, UART5, UART6 (Dedicated for Wireless board Telemetry connection))"
+      },
+      "final": {
+        "value": "6",
+        "unit": null,
+        "pages": [
+          2
+        ],
+        "evidence": "UART 6 sets(USART1, USART2, USART3, UART4, UART5, UART6 (Dedicated for Wireless board Telemetry connection))"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "i2c_count": {
+      "model": {
+        "value": "1",
+        "unit": null,
+        "page": 2,
+        "evidence": "I2C 1x Used for magnetometer, digital airspeed sensor"
+      },
+      "final": {
+        "value": "1",
+        "unit": null,
+        "pages": [
+          2
+        ],
+        "evidence": "I2C 1x Used for magnetometer, digital airspeed sensor"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "can_count": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "rc_input_protocols": {
+      "model": {
+        "value": "ELRS; CRSF; SBUS; IBUS; DSM; PPM",
+        "unit": null,
+        "page": 2,
+        "evidence": "ELRS/CRSF receiver Supported,connected to UART1 Built in inverter for SBUS input (UART2-RX) ... IBUS/DSM/PPM"
+      },
+      "final": {
+        "value": "ELRS; CRSF; SBUS; IBUS; DSM; PPM",
+        "unit": null,
+        "pages": [
+          2
+        ],
+        "evidence": "ELRS/CRSF receiver Supported,connected to UART1 Built in inverter for SBUS input (UART2-RX) ... IBUS/DSM/PPM"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "telemetry_protocols": {
+      "model": {
+        "value": "SmartPort; Mavlink2",
+        "unit": null,
+        "page": 2,
+        "evidence": "SmartPort Telemetry,enable Softserial_Tx2"
+      },
+      "final": {
+        "value": "SmartPort; Mavlink2",
+        "unit": null,
+        "pages": [
+          2
+        ],
+        "evidence": "SmartPort Telemetry,enable Softserial_Tx2"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "esc_protocols": {
+      "model": {
+        "value": "PWM; DShot",
+        "unit": null,
+        "page": 2,
+        "evidence": "*All motor/servo outputs are DShot and PWM capable."
+      },
+      "final": {
+        "value": "PWM; DShot",
+        "unit": null,
+        "pages": [
+          2
+        ],
+        "evidence": "*All motor/servo outputs are DShot and PWM capable."
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "default_baud_rate": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "bec_output_voltage": {
+      "model": {
+        "value": "5.1..5.3",
+        "unit": "V",
+        "page": 2,
+        "evidence": "FC BEC output Output 5.2V +/- 0.1V DC Continuous current 2.4 Amps, 3A Peak"
+      },
+      "final": {
+        "value": "5.1..5.3",
+        "unit": "V",
+        "pages": [
+          2
+        ],
+        "evidence": "FC BEC output Output 5.2V +/- 0.1V DC Continuous current 2.4 Amps, 3A Peak"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "bec_output_current": {
+      "model": {
+        "value": "2.4",
+        "unit": "A",
+        "page": 2,
+        "evidence": "FC BEC output Output 5.2V +/- 0.1V DC Continuous current 2.4 Amps, 3A Peak"
+      },
+      "final": {
+        "value": "2.4",
+        "unit": "A",
+        "pages": [
+          2
+        ],
+        "evidence": "FC BEC output Output 5.2V +/- 0.1V DC Continuous current 2.4 Amps, 3A Peak"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "operating_temperature": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "mass": {
+      "model": {
+        "value": "35",
+        "unit": "g",
+        "page": 1,
+        "evidence": "Weight 35g（with USB extender）"
+      },
+      "final": {
+        "value": "35",
+        "unit": "g",
+        "pages": [
+          1
+        ],
+        "evidence": "Weight 35g（with USB extender）"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "dimensions": {
+      "model": {
+        "value": "52 x 32 x 19",
+        "unit": "mm",
+        "page": 1,
+        "evidence": "Dimension 52（L） x 32（W） x 19（H） mm"
+      },
+      "final": {
+        "value": "52 x 32 x 19",
+        "unit": "mm",
+        "pages": [
+          1
+        ],
+        "evidence": "Dimension 52（L） x 32（W） x 19（H） mm"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "connector_types": {
+      "model": {
+        "value": "USB TYPE-C; SH1.0; GH1.25; solder pads; pin headers",
+        "unit": null,
+        "page": 1,
+        "evidence": "SH1.0 6P Analog camera connector GPS module connector ... GH1.25 4P ... USB TYPE-C Port"
+      },
+      "final": {
+        "value": "USB TYPE-C; SH1.0; GH1.25; solder pads; pin headers",
+        "unit": null,
+        "pages": [
+          1
+        ],
+        "evidence": "SH1.0 6P Analog camera connector GPS module connector ... GH1.25 4P ... USB TYPE-C Port"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "firmware_support": {
+      "model": {
+        "value": "INAV; ArduPilot",
+        "unit": null,
+        "page": 1,
+        "evidence": "FC Firmware INAV / Ardupilot"
+      },
+      "final": {
+        "value": "INAV; ArduPilot",
+        "unit": null,
+        "pages": [
+          1
+        ],
+        "evidence": "FC Firmware INAV / Ardupilot"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "main_processor": {
+      "model": {
+        "value": "STM32F405",
+        "unit": null,
+        "page": 2,
+        "evidence": "MCU STM32F405,168MHz,1MB Flash"
+      },
+      "final": {
+        "value": "STM32F405",
+        "unit": null,
+        "pages": [
+          2
+        ],
+        "evidence": "MCU STM32F405,168MHz,1MB Flash"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "rf_frequency_range": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "OVERRIDE: wireless board present, \"4 RF modes: Bluetooth BLE, Wi-Fi, classic Bluetooth SPP\" (p.1); no frequency stated",
+      "na_source": null
+    }
+  },
+  "review_fields": {
+    "load_current_a": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "hardware_revision": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "firmware_version": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "link_authentication": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "logic_5v_tolerant": {
+      "model": null,
+      "final": {
+        "value": true,
+        "unit": "V",
+        "pages": [
+          2
+        ],
+        "evidence": "TX1 RX1 5V tolerant I/O UART1"
+      },
+      "review_status": "filled",
+      "review_note": "all UART pins TX1–TX6/RX1–RX6 listed as \"5V tolerant I/O\"; PWM S1–S11 and LED also 5V tolerant (p.X)",
+      "na_source": null
+    }
+  },
+  "functions": [],
+  "review": {
+    "reviewer": "Lalu Muhamad Alhadad",
+    "started_at": "2026-12-01T05:19:10Z",
+    "approved_at": "2026-12-01T05:19:42Z",
+    "active_review_s": 31.6,
+    "idle_excluded_s": 0.0,
+    "approved": true
+  },
+  "revision": {
+    "supersedes": "fc_speedybee_f405wing@v2",
+    "supersedes_sha256": "967592d130d5a19894380d632cdddc324d90c7b4cba353ec1cb1833a43bf8830",
+    "reason": "§6: wireless board reviewed normally (OVERRIDE)",
+    "created_at": "2026-12-01T05:07:12Z"
+  },
+  "record_sha256": "4d9d65399dba553796824c2fc0248190fd164f796d9964559d393c7caee1bd30"
+}

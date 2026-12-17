@@ -1,0 +1,187 @@
+{
+  "lock_format": 1,
+  "locked_at": "2026-12-01T09:35:35+04:00",
+  "locked_by": "Lalu Muhamad Alhadad",
+  "tool_commit": "1e66d75fa28f4104fe26a83173d10511adf1e3be",
+  "count": 16,
+  "catalog_sha256": "5e0f05c676e5adbfbc9621b66de286d355a21f82d6008e36aa978e40c009b431",
+  "sources_md_sha256": "2c51a17f0e6ca66c3131c8e58b018b63a702965aa42d6de2cec94e14a03942f5",
+  "components": {
+    "bec_hobbywing_ubec_5a": {
+      "ref": "bec_hobbywing_ubec_5a@v1",
+      "version": 1,
+      "component_type": "bec",
+      "record_sha256": "f90e9b5fc9c611f3b66990121fcee015edc752756cba6e186f077841c2c16014",
+      "file": "bec_hobbywing_ubec_5a@v1.json",
+      "file_sha256": "7fc7be98c2dce1917ecc846e99fb9efa66be621bde6ce835a0966cd2d90126cb",
+      "pdf": "bec_hobbywing_ubec_5a.pdf",
+      "pdf_sha256": "f65c3bf5445d790fb843ae8687f10748728c6c5a231fbf5b220341917bf0ed4c",
+      "approved_at": "2026-11-23T12:38:40+00:00"
+    },
+    "bec_matek_bec12s_pro": {
+      "ref": "bec_matek_bec12s_pro@v2",
+      "version": 2,
+      "component_type": "bec",
+      "record_sha256": "3b0be46cd4e864de9b42623534800a56f60b809e138fe7d34c04291fee8568fc",
+      "file": "bec_matek_bec12s_pro@v2.json",
+      "file_sha256": "2eb7952cad8255525e8d67fe8b6775b0715730734d689de8b65d23d6e22d34a5",
+      "pdf": "bec_matek_bec12s_pro.pdf",
+      "pdf_sha256": "8ed837cce660fb50a6ee44e492839dfb131b89d3e6da6f844050656b0638c642",
+      "approved_at": "2026-12-01T05:18:46+00:00"
+    },
+    "bec_pololu_d24v10f5": {
+      "ref": "bec_pololu_d24v10f5@v2",
+      "version": 2,
+      "component_type": "bec",
+      "record_sha256": "3fb2fbe784de2964561d4ffee813ec398ff8940cc7f5baf661a1172aec2e2d3c",
+      "file": "bec_pololu_d24v10f5@v2.json",
+      "file_sha256": "218b3bd54041b8a8348c97acb86bc4d29af465912a3155cc9ce7952acdb822d9",
+      "pdf": "bec_pololu_d24v10f5.pdf",
+      "pdf_sha256": "c321f12f339a46079b6033a7620ef119558073b0775c7567fe8b990a176ce067",
+      "approved_at": "2026-11-26T13:23:34+00:00"
+    },
+    "fc_cubeblack": {
+      "ref": "fc_cubeblack@v2",
+      "version": 2,
+      "component_type": "flight_controller",
+      "record_sha256": "50d877e8d746d3dac0204742099c071ec0cca5633993947d6150e66f907e4ca7",
+      "file": "fc_cubeblack@v2.json",
+      "file_sha256": "b766401b096f8b71e16212a2803919b3606810a4c2e321f7b00a1b1d44469ff9",
+      "pdf": "fc_cubeblack.pdf",
+      "pdf_sha256": "8c48e99a334a8bc49059f28851a6b595c87937105dba82aac8726fa6b8485a50",
+      "approved_at": "2026-12-01T05:18:02+00:00"
+    },
+    "fc_matek_f411wse": {
+      "ref": "fc_matek_f411wse@v1",
+      "version": 1,
+      "component_type": "flight_controller",
+      "record_sha256": "cc5c877e88b22c0a055a54b84fae3d3e959514d9e8aca38844f33a5f480ed5f0",
+      "file": "fc_matek_f411wse@v1.json",
+      "file_sha256": "7d14d85f549e0c50e71dbc46008a2681eebdec67447d2f9ed65dc756e3bf7acb",
+      "pdf": "fc_matek_f411wse.pdf",
+      "pdf_sha256": "a242973178f3f7ca0047a7fad70b0004064481cc6a7ad1fd2eedcb245e40b4e1",
+      "approved_at": "2026-11-25T11:45:01+00:00"
+    },
+    "fc_pixhawk6c": {
+      "ref": "fc_pixhawk6c@v2",
+      "version": 2,
+      "component_type": "flight_controller",
+      "record_sha256": "f5e0154e27e2a182c0986e043d3960764ce3532832662b8647381a60c94cffdf",
+      "file": "fc_pixhawk6c@v2.json",
+      "file_sha256": "e5923a6e9e41fa18c161af6203bc1a04f904c600779523189f9f18edc87d96fb",
+      "pdf": "fc_pixhawk6c.pdf",
+      "pdf_sha256": "8e6aff5f4d955eeaf59fa546302f06f6cbfae68054b7d2d74cde04773d230054",
+      "approved_at": "2026-12-01T05:20:23+00:00"
+    },
+    "fc_speedybee_f405wing": {
+      "ref": "fc_speedybee_f405wing@v3",
+      "version": 3,
+      "component_type": "flight_controller",
+      "record_sha256": "4d9d65399dba553796824c2fc0248190fd164f796d9964559d393c7caee1bd30",
+      "file": "fc_speedybee_f405wing@v3.json",
+      "file_sha256": "4577806a47c3f361aac7e625d7411b871f9996e1e4e9385b078bc95a61574b50",
+      "pdf": "fc_speedybee_f405wing.pdf",
+      "pdf_sha256": "9a4b5bd36013d433597b5c382142b3745eccc2459c0d38229d5504e00690219a",
+      "approved_at": "2026-12-01T05:19:42+00:00"
+    },
+    "gnss_holybro_dronecan_m9n": {
+      "ref": "gnss_holybro_dronecan_m9n@v1",
+      "version": 1,
+      "component_type": "gnss",
+      "record_sha256": "6aab9f57fd57a81900742bd62b63e6af5891859c5d4c6306343d29f899b06146",
+      "file": "gnss_holybro_dronecan_m9n@v1.json",
+      "file_sha256": "9c8df304845b3cb5be7d0bdf6de103e437526729bcc609cc943a2523dc16d4dd",
+      "pdf": "gnss_holybro_dronecan_m9n.pdf",
+      "pdf_sha256": "b474f042c3c37edc1a9d200bdd090d472bcd569a6e82a48bfdd4d32282585733",
+      "approved_at": "2026-11-26T06:31:45+00:00"
+    },
+    "gnss_holybro_m10": {
+      "ref": "gnss_holybro_m10@v1",
+      "version": 1,
+      "component_type": "gnss",
+      "record_sha256": "b3ab8398e9fb8e9f75d86d0d91be63892ca6e8f8cd34effe4e257eb3dcd5a21a",
+      "file": "gnss_holybro_m10@v1.json",
+      "file_sha256": "2a96364aff4c30760456ddb9fbbd258edc7eac6593214c47863c9b60a6a0578b",
+      "pdf": "gnss_holybro_m10.pdf",
+      "pdf_sha256": "20fabf388635e90e6832e418ce0bed2d41940691912627728f3579f9a921cbff",
+      "approved_at": "2026-11-26T12:48:44+00:00"
+    },
+    "pm_holybro_pm02_v3": {
+      "ref": "pm_holybro_pm02_v3@v2",
+      "version": 2,
+      "component_type": "power_module",
+      "record_sha256": "04efdbf9c47f6d285913bb97a34a0d87582eecac48718c66c591f08df22dda54",
+      "file": "pm_holybro_pm02_v3@v2.json",
+      "file_sha256": "301258e4de9ea218935d00490f51da64fa50fa2fc6f24687a7b878dc92a6969a",
+      "pdf": "pm_holybro_pm02_v3.pdf",
+      "pdf_sha256": "abd4d47b458e9ca95c89ea63109c916695bf8777932a6f16339810b7838c5d14",
+      "approved_at": "2026-11-26T18:00:33+00:00"
+    },
+    "pm_holybro_pm02d": {
+      "ref": "pm_holybro_pm02d@v2",
+      "version": 2,
+      "component_type": "power_module",
+      "record_sha256": "771f6d4061f37a1e6fd3805f746e1ce9de3ffcb23ed007f12e6c06fa6e4f5edf",
+      "file": "pm_holybro_pm02d@v2.json",
+      "file_sha256": "c2c2b529f86fbf31ed57ec38a8a85af06def42a796108e63f88b74f745372485",
+      "pdf": "pm_holybro_pm02d.pdf",
+      "pdf_sha256": "b70c2f1ca76004cb6627105c5db830edb89cd7f5feec038968e478f160b480b6",
+      "approved_at": "2026-11-30T13:50:32+00:00"
+    },
+    "rx_flysky_fsia6b": {
+      "ref": "rx_flysky_fsia6b@v2",
+      "version": 2,
+      "component_type": "rc_receiver",
+      "record_sha256": "fcc9d6a2c31e4d72e08074f589fd64bc8d37face9bb723d9d310d5897dc18688",
+      "file": "rx_flysky_fsia6b@v2.json",
+      "file_sha256": "682794c9eec446df9c3d35ab2d68c5936cca5a1d3c73c82c2340bc85b3eba5db",
+      "pdf": "rx_flysky_fsia6b.pdf",
+      "pdf_sha256": "15c0bf5fe7b90db6fd5e26cf8396091e72624b9ffa7714c56ee9835008ce27a3",
+      "approved_at": "2026-12-01T05:16:26+00:00"
+    },
+    "rx_frsky_x8r": {
+      "ref": "rx_frsky_x8r@v2",
+      "version": 2,
+      "component_type": "rc_receiver",
+      "record_sha256": "d2de264833ac98e75c6360301fc6b67556e49b7d0c7a8226a3075a822913ada7",
+      "file": "rx_frsky_x8r@v2.json",
+      "file_sha256": "487ec4210c55b0b74304b6f5beaf2436cbcbfafbecda5781afdde4e06cc50723",
+      "pdf": "rx_frsky_x8r.pdf",
+      "pdf_sha256": "fe853f3757c93cd852812c39b355bde710119fb752caa47a87bf7e7a736113a5",
+      "approved_at": "2026-12-01T05:17:04+00:00"
+    },
+    "rx_radiomaster_rp1": {
+      "ref": "rx_radiomaster_rp1@v3",
+      "version": 3,
+      "component_type": "rc_receiver",
+      "record_sha256": "f5be821ed20cf1aa53ac04b67af1b99ddbac354ddb86c2022eba5da365b9c07e",
+      "file": "rx_radiomaster_rp1@v3.json",
+      "file_sha256": "ec6b5011aab9a985857c7df72e2bf02dadec40a87b075a66604c05f9ef65a75a",
+      "pdf": "rx_radiomaster_rp1.pdf",
+      "pdf_sha256": "37329d09053d99d0638b5a9b4f5520df0a9d50133cb963c8aef61768b0dea328",
+      "approved_at": "2026-11-26T18:07:29+00:00"
+    },
+    "tel_holybro_sik_v3": {
+      "ref": "tel_holybro_sik_v3@v4",
+      "version": 4,
+      "component_type": "telemetry_radio",
+      "record_sha256": "2b315df46b8c423af46a632e703c54d09df5e778458e14cce879f8d3d13198cd",
+      "file": "tel_holybro_sik_v3@v4.json",
+      "file_sha256": "e06207f7b3411a35e4b4c259ff80113daac36f6b6acf43414610921c31e43aeb",
+      "pdf": "tel_holybro_sik_v3.pdf",
+      "pdf_sha256": "53db7fc970b52bd8c3abf3bf08c68cfcf3bb7989347dc07f317a70cc933e7c4f",
+      "approved_at": "2026-11-30T13:55:27+00:00"
+    },
+    "tel_rfd900": {
+      "ref": "tel_rfd900@v1",
+      "version": 1,
+      "component_type": "telemetry_radio",
+      "record_sha256": "7e6bf80e6dd7416794edc54e9f575af328e70aa9aecac5b2112c69d4433ace32",
+      "file": "tel_rfd900@v1.json",
+      "file_sha256": "af81ec69bdace055d88ef63cf81f972acea37dedd0f2355b2a899d57f39d1782",
+      "pdf": "tel_rfd900.pdf",
+      "pdf_sha256": "deebf90331fc2ae7d6ecd7c49b7bd94f2003e9a56199ec13a1eb28a33a279f31",
+      "approved_at": "2026-11-26T18:26:00+00:00"
+    }
+  }
+}

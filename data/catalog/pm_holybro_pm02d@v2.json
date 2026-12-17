@@ -1,0 +1,463 @@
+{
+  "component_id": "pm_holybro_pm02d",
+  "version": 2,
+  "component_type": "power_module",
+  "manufacturer": "Holybro",
+  "product": "Power Module",
+  "document": {
+    "file": "pm_holybro_pm02d.pdf",
+    "sha256": "b70c2f1ca76004cb6627105c5db830edb89cd7f5feec038968e478f160b480b6",
+    "source_url": "https://docs.px4.io/main/en/power_module/holybro_pm02d",
+    "downloaded_on": "2026-11-24",
+    "source_type": "web_print"
+  },
+  "extraction": {
+    "run_id": "2026-11-26T17-50-56Z_pm_holybro_pm02d",
+    "model_id": "gemini-3.8-flash",
+    "model_version": "gemini-3.8-flash",
+    "prompt_version": "v1.2",
+    "attempts": 1,
+    "schema_valid": true,
+    "manual_fill": false,
+    "latency_s": 37.048,
+    "tokens_in": 3542,
+    "tokens_out": 930,
+    "cost_usd": 0.020368
+  },
+  "fields": {
+    "supply_voltage": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "only upper bound stated: \"Battery supported: up to 6S battery\" (p.2); \"Max input voltage: 36V\" (p.1) is an absolute rating",
+      "na_source": null
+    },
+    "max_continuous_current": {
+      "model": {
+        "value": "60",
+        "unit": "A",
+        "page": 1,
+        "evidence": "Rated current: 60A"
+      },
+      "final": {
+        "value": "60",
+        "unit": "A",
+        "pages": [
+          1
+        ],
+        "evidence": "Rated current: 60A"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "burst_current": {
+      "model": {
+        "value": "120",
+        "unit": "A",
+        "page": 2,
+        "evidence": "Max current: 120A (<60S)"
+      },
+      "final": {
+        "value": "120",
+        "unit": "A",
+        "pages": [
+          2
+        ],
+        "evidence": "Max current: 120A (<60S)"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "logic_level": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "uart_count": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "i2c_count": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": "1",
+        "unit": null,
+        "pages": [
+          1
+        ],
+        "evidence": "The power module is connected using the I2C protocol."
+      },
+      "review_status": "filled",
+      "review_note": "",
+      "na_source": null
+    },
+    "can_count": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "rc_input_protocols": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "telemetry_protocols": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": "I2C",
+        "unit": null,
+        "pages": [
+          2
+        ],
+        "evidence": "Communication protocol: I2C"
+      },
+      "review_status": "filled",
+      "review_note": "",
+      "na_source": null
+    },
+    "esc_protocols": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "default_baud_rate": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "bec_output_voltage": {
+      "model": {
+        "value": "5.2..5.2",
+        "unit": "V",
+        "page": 2,
+        "evidence": "Switching regulator outputs: 5.2V and 3A max"
+      },
+      "final": {
+        "value": "5.2..5.2",
+        "unit": "V",
+        "pages": [
+          2
+        ],
+        "evidence": "Switching regulator outputs: 5.2V and 3A max"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "bec_output_current": {
+      "model": {
+        "value": "3",
+        "unit": "A",
+        "page": 2,
+        "evidence": "Switching regulator outputs: 5.2V and 3A max"
+      },
+      "final": {
+        "value": "3",
+        "unit": "A",
+        "pages": [
+          2
+        ],
+        "evidence": "Switching regulator outputs: 5.2V and 3A max"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "operating_temperature": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "mass": {
+      "model": {
+        "value": "20",
+        "unit": "g",
+        "page": 2,
+        "evidence": "Weight: 20g"
+      },
+      "final": {
+        "value": "20",
+        "unit": "g",
+        "pages": [
+          2
+        ],
+        "evidence": "Weight: 20g"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "dimensions": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "connector_types": {
+      "model": {
+        "value": "XT60; CLIK-Mate",
+        "unit": null,
+        "page": 2,
+        "evidence": "PM02D board with XT60 connectors 6pin 2.00mm pitch CLIK-Mate cable"
+      },
+      "final": {
+        "value": "XT60; CLIK-Mate",
+        "unit": null,
+        "pages": [
+          2
+        ],
+        "evidence": "PM02D board with XT60 connectors 6pin 2.00mm pitch CLIK-Mate cable"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "firmware_support": {
+      "model": {
+        "value": "PX4",
+        "unit": null,
+        "page": 3,
+        "evidence": "PX4 Configuration Enable parameter SENS_EN_INA228"
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "PX4 appears as configuration guide (p.3); PM has no firmware.",
+      "na_source": "reviewer"
+    },
+    "main_processor": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "rf_frequency_range": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    }
+  },
+  "review_fields": {
+    "load_current_a": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "hardware_revision": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "p.3 warns of an older 6S version (INA226) with the same name; this document covers the INA228 version",
+      "na_source": null
+    },
+    "firmware_version": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "link_authentication": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "logic_5v_tolerant": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    }
+  },
+  "functions": [],
+  "review": {
+    "reviewer": "Lalu Muhamad Alhadad",
+    "started_at": "2026-11-30T13:46:08Z",
+    "approved_at": "2026-11-30T13:50:32Z",
+    "active_review_s": 211.9,
+    "idle_excluded_s": 0.0,
+    "approved": true
+  },
+  "revision": {
+    "supersedes": "pm_holybro_pm02d@v1",
+    "supersedes_sha256": "041afeab33b373849a5a90957ba2d517521f40252d5552571363e7ccaf1bd83a",
+    "reason": "M2-12: range stated with only one bound must be not_documented (supply_voltage '..6' was parsed as 6..6).",
+    "created_at": "2026-11-30T13:46:08Z"
+  },
+  "record_sha256": "771f6d4061f37a1e6fd3805f746e1ce9de3ffcb23ed007f12e6c06fa6e4f5edf"
+}

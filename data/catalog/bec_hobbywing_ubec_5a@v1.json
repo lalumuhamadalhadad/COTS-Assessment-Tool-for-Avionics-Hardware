@@ -1,0 +1,456 @@
+{
+  "component_id": "bec_hobbywing_ubec_5a",
+  "version": 1,
+  "component_type": "bec",
+  "manufacturer": "Hobbywing",
+  "product": "BEC",
+  "document": {
+    "file": "bec_hobbywing_ubec_5a.pdf",
+    "sha256": "f65c3bf5445d790fb843ae8687f10748728c6c5a231fbf5b220341917bf0ed4c",
+    "source_url": null,
+    "downloaded_on": "2026-11-23",
+    "source_type": "native_pdf"
+  },
+  "extraction": {
+    "run_id": "2026-11-23T10-51-35Z_bec_hobbywing_ubec_5a",
+    "model_id": "gemini-3.8-flash",
+    "model_version": "gemini-3.8-flash",
+    "prompt_version": "v1.2",
+    "attempts": 1,
+    "schema_valid": true,
+    "manual_fill": false,
+    "latency_s": 14.64,
+    "tokens_in": 2490,
+    "tokens_out": 926,
+    "cost_usd": 0.006727
+  },
+  "fields": {
+    "supply_voltage": {
+      "model": {
+        "value": "2..8",
+        "unit": "S",
+        "page": 1,
+        "evidence": "Main Input Voltage 2-8S LiPo"
+      },
+      "final": {
+        "value": "2..8",
+        "unit": "S",
+        "pages": [
+          1
+        ],
+        "evidence": "Main Input Voltage 2-8S LiPo"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "max_continuous_current": {
+      "model": {
+        "value": "5",
+        "unit": "A",
+        "page": 1,
+        "evidence": "Continuous Current: 5A, Peak Current: 15A"
+      },
+      "final": {
+        "value": "5",
+        "unit": "A",
+        "pages": [
+          1
+        ],
+        "evidence": "Continuous Current: 5A, Peak Current: 15A"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "burst_current": {
+      "model": {
+        "value": "15",
+        "unit": "A",
+        "page": 1,
+        "evidence": "Continuous Current: 5A, Peak Current: 15A"
+      },
+      "final": {
+        "value": "15",
+        "unit": "A",
+        "pages": [
+          1
+        ],
+        "evidence": "Continuous Current: 5A, Peak Current: 15A"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "logic_level": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "uart_count": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "i2c_count": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "can_count": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "rc_input_protocols": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "telemetry_protocols": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "esc_protocols": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "default_baud_rate": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "bec_output_voltage": {
+      "model": {
+        "value": "5.0..7.4",
+        "unit": "V",
+        "page": 1,
+        "evidence": "Output Voltage 5.0V /6.0V /7.4V"
+      },
+      "final": {
+        "value": "5.0..7.4",
+        "unit": "V",
+        "pages": [
+          1
+        ],
+        "evidence": "Output Voltage 5.0V /6.0V /7.4V"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "bec_output_current": {
+      "model": {
+        "value": "5",
+        "unit": "A",
+        "page": 1,
+        "evidence": "Output Amperage Continuous Current: 5A, Peak Current: 15A"
+      },
+      "final": {
+        "value": "5",
+        "unit": "A",
+        "pages": [
+          1
+        ],
+        "evidence": "Output Amperage Continuous Current: 5A, Peak Current: 15A"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "operating_temperature": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "not_documented: only thermal protection threshold stated (\"exceeds 130°C\", p.X); no operating range",
+      "na_source": null
+    },
+    "mass": {
+      "model": {
+        "value": "21",
+        "unit": "g",
+        "page": 1,
+        "evidence": "Weight 21g"
+      },
+      "final": {
+        "value": "21",
+        "unit": "g",
+        "pages": [
+          1
+        ],
+        "evidence": "Weight 21g"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "dimensions": {
+      "model": {
+        "value": "50 x 17 x 10",
+        "unit": "mm",
+        "page": 1,
+        "evidence": "Size 50*17*10mm"
+      },
+      "final": {
+        "value": "50 x 17 x 10",
+        "unit": "mm",
+        "pages": [
+          1
+        ],
+        "evidence": "Size 50*17*10mm"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "connector_types": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "firmware_support": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "main_processor": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "rf_frequency_range": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    }
+  },
+  "review_fields": {
+    "load_current_a": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "hardware_revision": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "firmware_version": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "link_authentication": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "logic_5v_tolerant": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    }
+  },
+  "functions": [],
+  "review": {
+    "reviewer": "Lalu Muhamad Alhadad",
+    "started_at": "2026-11-23T10:51:51Z",
+    "approved_at": "2026-11-23T12:38:40Z",
+    "active_review_s": 616.8,
+    "idle_excluded_s": 0.0,
+    "approved": true
+  },
+  "revision": null,
+  "record_sha256": "f90e9b5fc9c611f3b66990121fcee015edc752756cba6e186f077841c2c16014"
+}

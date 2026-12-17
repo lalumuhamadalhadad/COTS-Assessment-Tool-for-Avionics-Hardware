@@ -1,0 +1,471 @@
+{
+  "component_id": "fc_pixhawk6c",
+  "version": 2,
+  "component_type": "flight_controller",
+  "manufacturer": "Holybro",
+  "product": "Flight Controller",
+  "document": {
+    "file": "fc_pixhawk6c.pdf",
+    "sha256": "8e6aff5f4d955eeaf59fa546302f06f6cbfae68054b7d2d74cde04773d230054",
+    "source_url": "https://docs.holybro.com/autopilot/pixhawk-6c/technical-specification",
+    "downloaded_on": "2026-11-25",
+    "source_type": "web_print"
+  },
+  "extraction": {
+    "run_id": "2026-11-25T11-46-39Z_fc_pixhawk6c",
+    "model_id": "gemini-3.8-flash",
+    "model_version": "gemini-3.8-flash",
+    "prompt_version": "v1.2",
+    "attempts": 1,
+    "schema_valid": true,
+    "manual_fill": false,
+    "latency_s": 99.781,
+    "tokens_in": 3542,
+    "tokens_out": 997,
+    "cost_usd": 0.05117
+  },
+  "fields": {
+    "supply_voltage": {
+      "model": {
+        "value": "4.75..5.25",
+        "unit": "V",
+        "page": 1,
+        "evidence": "USB Power Input: 4.75~5.25V"
+      },
+      "final": {
+        "value": "4.75..5.25",
+        "unit": "V",
+        "pages": [
+          1
+        ],
+        "evidence": "USB Power Input: 4.75~5.25V"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "max_continuous_current": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "burst_current": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "logic_level": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "uart_count": {
+      "model": {
+        "value": "3",
+        "unit": null,
+        "page": 2,
+        "evidence": "3 general-purpose serial ports"
+      },
+      "final": {
+        "value": "3",
+        "unit": null,
+        "pages": [
+          2
+        ],
+        "evidence": "3 general-purpose serial ports"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "i2c_count": {
+      "model": {
+        "value": "1",
+        "unit": null,
+        "page": 2,
+        "evidence": "1 I2C port"
+      },
+      "final": {
+        "value": "1",
+        "unit": null,
+        "pages": [
+          2
+        ],
+        "evidence": "1 I2C port"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "can_count": {
+      "model": {
+        "value": "2",
+        "unit": null,
+        "page": 2,
+        "evidence": "2 CAN Buses"
+      },
+      "final": {
+        "value": "2",
+        "unit": null,
+        "pages": [
+          2
+        ],
+        "evidence": "2 CAN Buses"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "rc_input_protocols": {
+      "model": {
+        "value": "Spektrum; DSM; S.BUS; CPPM",
+        "unit": null,
+        "page": 2,
+        "evidence": "Dedicated R/C input for Spektrum / DSM and S.BUS, CPPM"
+      },
+      "final": {
+        "value": "Spektrum; DSM; S.BUS; CPPM",
+        "unit": null,
+        "pages": [
+          2
+        ],
+        "evidence": "Dedicated R/C input for Spektrum / DSM and S.BUS, CPPM"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "telemetry_protocols": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "esc_protocols": {
+      "model": {
+        "value": "PWM",
+        "unit": null,
+        "page": 2,
+        "evidence": "16 PWM servo outputs (8 from IO, 8 from FMU)"
+      },
+      "final": {
+        "value": "PWM",
+        "unit": null,
+        "pages": [
+          2
+        ],
+        "evidence": "16 PWM servo outputs (8 from IO, 8 from FMU)"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "default_baud_rate": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "bec_output_voltage": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "bec_output_current": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": "1.5",
+        "unit": "A",
+        "pages": [
+          1
+        ],
+        "evidence": "All other ports combined output current limiter: 1.5A"
+      },
+      "review_status": "filled",
+      "review_note": "PORT-LIMIT: Telem1+GPS2 1.5A; all other ports combined 1.5A",
+      "na_source": null
+    },
+    "operating_temperature": {
+      "model": {
+        "value": "-25..85",
+        "unit": "°c",
+        "page": 2,
+        "evidence": "Operating temperature: -25 ~ 85°c"
+      },
+      "final": {
+        "value": "-25..85",
+        "unit": "°c",
+        "pages": [
+          2
+        ],
+        "evidence": "Operating temperature: -25 ~ 85°c"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "mass": {
+      "model": {
+        "value": "59.3",
+        "unit": "g",
+        "page": 2,
+        "evidence": "Weight (Aluminum Case): 59.3g"
+      },
+      "final": {
+        "value": "59.3",
+        "unit": "g",
+        "pages": [
+          2
+        ],
+        "evidence": "Weight (Aluminum Case): 59.3g"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "dimensions": {
+      "model": {
+        "value": "84.8 x 44 x 12.4",
+        "unit": "mm",
+        "page": 2,
+        "evidence": "Dimensions: 84.8 * 44 * 12.4 mm"
+      },
+      "final": {
+        "value": "84.8 x 44 x 12.4",
+        "unit": "mm",
+        "pages": [
+          2
+        ],
+        "evidence": "Dimensions: 84.8 * 44 * 12.4 mm"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "connector_types": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "firmware_support": {
+      "model": {
+        "value": "PX4; ArduPilot",
+        "unit": null,
+        "page": 1,
+        "evidence": "PX4 Guide Ardupilot Wiki"
+      },
+      "final": {
+        "value": "PX4; ArduPilot",
+        "unit": null,
+        "pages": [
+          1
+        ],
+        "evidence": "PX4 Guide Ardupilot Wiki"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "main_processor": {
+      "model": {
+        "value": "STM32H743",
+        "unit": null,
+        "page": 1,
+        "evidence": "FMU Processor: STM32H743"
+      },
+      "final": {
+        "value": "STM32H743",
+        "unit": null,
+        "pages": [
+          1
+        ],
+        "evidence": "FMU Processor: STM32H743"
+      },
+      "review_status": "confirmed",
+      "review_note": "",
+      "na_source": null
+    },
+    "rf_frequency_range": {
+      "model": {
+        "value": null,
+        "unit": null,
+        "page": null,
+        "evidence": null
+      },
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    }
+  },
+  "review_fields": {
+    "load_current_a": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "hardware_revision": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "firmware_version": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    },
+    "link_authentication": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_applicable",
+      "review_note": "",
+      "na_source": "type_default"
+    },
+    "logic_5v_tolerant": {
+      "model": null,
+      "final": {
+        "value": null,
+        "unit": null,
+        "pages": [],
+        "evidence": null
+      },
+      "review_status": "not_documented",
+      "review_note": "",
+      "na_source": null
+    }
+  },
+  "functions": [],
+  "review": {
+    "reviewer": "Lalu Muhamad Alhadad",
+    "started_at": "2026-12-01T05:20:01Z",
+    "approved_at": "2026-12-01T05:20:23Z",
+    "active_review_s": 21.5,
+    "idle_excluded_s": 0.0,
+    "approved": true
+  },
+  "revision": {
+    "supersedes": "fc_pixhawk6c@v1",
+    "supersedes_sha256": "d1b0b78567d0e1c434977576e426c026a2709f4c31c3d567c9ec7788481ccf84",
+    "reason": "D14: port current limit of an FC without onboard BEC",
+    "created_at": "2026-12-01T05:07:12Z"
+  },
+  "record_sha256": "f5e0154e27e2a182c0986e043d3960764ce3532832662b8647381a60c94cffdf"
+}
