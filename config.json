@@ -1,0 +1,52 @@
+{
+  "_note": "Single source of truth for model settings and rule parameters.",
+  "tool_version_source": "git",
+  "extraction": {
+    "adapter": "gemini",
+    "model_id": "gemini-3.8-flash",
+    "api_key_env": "GEMINI_API_KEY",
+    "prompt_version": "v1.2",
+    "temperature": 0,
+    "seed": 42,
+    "thinking": null,
+    "schema_mode": "json_schema",
+    "max_retries": 8,
+    "timeout_s": 600,
+    "max_reextractions": 1,
+    "price_in_per_1m_usd": 0.75,
+    "price_out_per_1m_usd": 3.75
+  },
+  "review": {
+    "evidence_match_threshold": 85,
+    "idle_limit_s": 600,
+    "_idle_limit_s_note": "Active review time: a gap between two interactions on the Review page counts at most this many seconds; the rest is recorded as idle_excluded_s (M2-5).",
+    "autosave_s": 60,
+    "_autosave_s_note": "Review time (only time, not field edits) is written to the draft at most this often, and when switching component (M2-5)."
+  },
+  "rules": {
+    "mu": 0.20,
+    "cell_voltage_max_v": 4.2,
+    "cell_voltage_min_v": 3.3,
+    "_cell_voltage_min_v_note": "D7, decided 2026-11-18: LiPo 'empty' limit, project assumption.",
+    "r3_bounds": "inclusive",
+    "_r3_bounds_note": "D6, decided 2026-11-18: V_min <= V_source <= V_max. Allowed values: \"inclusive\", \"strict\".",
+    "lipo_cell_voltage_nominal": 3.7
+  },
+  "firmware": {
+    "release_tag": "Plane-4.7.2",
+    "_release_tag_note": "D1, decided 2026-11-18: ArduPilot Plane-4.7.2 (stable; release published 2026-10-14, commit fb773567 dated 2026-10-11).",
+    "table": "firmware_ref/ardupilot_Plane-4.7.2.json",
+    "lock": "firmware_ref/LOCK.json"
+  },
+  "catalog_lock": {"file": "catalog_lock/LOCK.json"},
+  "dirs": {
+    "datasheets": "data/datasheets",
+    "extractions": "data/extractions",
+    "catalog": "data/catalog",
+    "configurations": "data/configurations",
+    "reports": "data/reports",
+    "firmware_ref": "firmware_ref",
+    "scenarios": "scenarios",
+    "evaluation": "evaluation"
+  }
+}
